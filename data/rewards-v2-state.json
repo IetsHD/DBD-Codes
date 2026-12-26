@@ -3,8 +3,8 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-26T18:12:02.712Z",
-      "lastSuccess": "2026-12-26T18:12:02.713Z",
+      "checked": "2026-12-26T18:40:49.207Z",
+      "lastSuccess": "2026-12-26T18:40:49.208Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -12,14 +12,14 @@
           "detail": "5 codes"
         },
         {
-          "name": "UrGameTips",
-          "ok": true,
-          "detail": "48 codes"
-        },
-        {
           "name": "HowToVideoGame",
           "ok": true,
           "detail": "11 codes"
+        },
+        {
+          "name": "UrGameTips",
+          "ok": true,
+          "detail": "48 codes"
         },
         {
           "name": "TimeSaver",
@@ -30,8 +30,8 @@
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-26T18:12:03.173Z",
-      "lastSuccess": "2026-12-26T18:12:03.173Z",
+      "checked": "2026-12-26T18:40:49.661Z",
+      "lastSuccess": "2026-12-26T18:40:49.661Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -52,30 +52,30 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-26T18:12:04.539Z",
-      "lastSuccess": "2026-12-26T18:12:04.539Z",
+      "checked": "2026-12-26T18:40:50.817Z",
+      "lastSuccess": "2026-12-26T18:40:50.817Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-26T18:12:02.197Z",
+      "sourceScan": "2026-12-26T18:40:02.184Z",
       "count": 2
     },
     "events-poe2": {
       "status": "ok",
-      "checked": "2026-12-26T18:12:04.651Z",
-      "lastSuccess": "2026-12-26T18:12:04.651Z",
+      "checked": "2026-12-26T18:40:51.075Z",
+      "lastSuccess": "2026-12-26T18:40:51.075Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-phasmo": {
       "status": "ok",
-      "checked": "2026-12-26T18:12:04.727Z",
-      "lastSuccess": "2026-12-26T18:12:04.727Z",
+      "checked": "2026-12-26T18:40:51.079Z",
+      "lastSuccess": "2026-12-26T18:40:51.079Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-palia": {
       "status": "ok",
-      "checked": "2026-12-26T18:12:04.765Z",
-      "lastSuccess": "2026-12-26T18:12:04.765Z",
+      "checked": "2026-12-26T18:40:51.145Z",
+      "lastSuccess": "2026-12-26T18:40:51.145Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     }
@@ -235,7 +235,7 @@
     }
   ],
   "reminders": {},
-  "updated": "2026-12-26T18:12:04.765Z",
+  "updated": "2026-12-26T18:40:51.145Z",
   "events": [
     {
       "id": "poe2:295712334915045369",
@@ -321,5 +321,6 @@
       "first_seen": "2026-12-26T18:12:04.540Z",
       "notified": true
     }
-  ]
+  ],
+  "dailySchedules": []
 }
