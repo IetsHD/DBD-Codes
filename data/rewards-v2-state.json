@@ -3,13 +3,13 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-26T19:22:45.139Z",
-      "lastSuccess": "2026-12-26T19:22:45.139Z",
+      "checked": "2026-12-26T19:25:21.333Z",
+      "lastSuccess": "2026-12-26T19:25:21.333Z",
       "sources": [
         {
-          "name": "UrGameTips",
+          "name": "Dexerto",
           "ok": true,
-          "detail": "48 codes"
+          "detail": "5 codes"
         },
         {
           "name": "HowToVideoGame",
@@ -17,9 +17,9 @@
           "detail": "11 codes"
         },
         {
-          "name": "Dexerto",
+          "name": "UrGameTips",
           "ok": true,
-          "detail": "5 codes"
+          "detail": "48 codes"
         },
         {
           "name": "TimeSaver",
@@ -30,8 +30,8 @@
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-26T19:22:45.418Z",
-      "lastSuccess": "2026-12-26T19:22:45.418Z",
+      "checked": "2026-12-26T19:25:21.690Z",
+      "lastSuccess": "2026-12-26T19:25:21.690Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -52,30 +52,30 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-26T19:22:46.769Z",
-      "lastSuccess": "2026-12-26T19:22:46.769Z",
+      "checked": "2026-12-26T19:25:22.962Z",
+      "lastSuccess": "2026-12-26T19:25:22.962Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-26T19:22:02.620Z",
+      "sourceScan": "2026-12-26T19:25:01.709Z",
       "count": 2
     },
     "events-poe2": {
       "status": "ok",
-      "checked": "2026-12-26T19:22:46.991Z",
-      "lastSuccess": "2026-12-26T19:22:46.991Z",
+      "checked": "2026-12-26T19:25:23.679Z",
+      "lastSuccess": "2026-12-26T19:25:23.679Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-phasmo": {
       "status": "ok",
-      "checked": "2026-12-26T19:22:47.065Z",
-      "lastSuccess": "2026-12-26T19:22:47.065Z",
+      "checked": "2026-12-26T19:25:23.602Z",
+      "lastSuccess": "2026-12-26T19:25:23.602Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-palia": {
       "status": "ok",
-      "checked": "2026-12-26T19:22:47.122Z",
-      "lastSuccess": "2026-12-26T19:22:47.122Z",
+      "checked": "2026-12-26T19:25:23.464Z",
+      "lastSuccess": "2026-12-26T19:25:23.464Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     }
@@ -238,7 +238,7 @@
     "daily:palia-winterlights-2026-03": "2026-12-26T18:40:52.799Z",
     "center:free:Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z:2026-12-27T16:00:00.000Z": "2026-12-26T19:08:52.158Z"
   },
-  "updated": "2026-12-26T19:22:48.093Z",
+  "updated": "2026-12-26T19:25:24.604Z",
   "events": [
     {
       "id": "poe2:295712334915045369",
@@ -330,98 +330,98 @@
     "checks": {
       "Steam": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 10
       },
       "app:5460950": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5783200": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5899660": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5867140": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5707380": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5781860": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5830580": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5674030": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5335700": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "app:5795550": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 1
       },
       "news:2707930": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 8
       },
       "news:381210": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 8
       },
       "news:2694490": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 8
       },
       "news:1401590": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 8
       },
       "news:739630": {
         "status": "ok",
-        "checked": "2026-12-26T19:22:47.124Z",
-        "lastSuccess": "2026-12-26T19:22:47.124Z",
+        "checked": "2026-12-26T19:25:23.681Z",
+        "lastSuccess": "2026-12-26T19:25:23.681Z",
         "count": 8
       }
     },
@@ -643,6 +643,12 @@
     ],
     "recent": [
       {
+        "appid": "5030960",
+        "title": "PAWN SHIFT",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030960/fa89ebf3973d13eabad0169ba6216b7a1974a2c1/header.jpg?t=1798311678",
+        "link": "https://store.steampowered.com/app/5030960/"
+      },
+      {
         "appid": "5425390",
         "title": "Nebula",
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425390/1944748b917f95ffa1bbd18e409fabb6ef509104/header.jpg?t=1798308215",
@@ -707,12 +713,6 @@
         "title": "Life of Dotheg",
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/66c0e474ab29431a059c0c122806ccd523e42c48/header.jpg?t=1798287884",
         "link": "https://store.steampowered.com/app/5697060/"
-      },
-      {
-        "appid": "5690530",
-        "title": "Jiggliest Jelly",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/25bc582a76faa5c0531d219773b46d7e0d4d61a1/header.jpg?t=1798287782",
-        "link": "https://store.steampowered.com/app/5690530/"
       }
     ],
     "apps": {
@@ -727,7 +727,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5460950": {
         "appid": "5460950",
@@ -740,7 +740,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5674030": {
         "appid": "5674030",
@@ -753,7 +753,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5707380": {
         "appid": "5707380",
@@ -766,7 +766,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5781860": {
         "appid": "5781860",
@@ -779,7 +779,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5783200": {
         "appid": "5783200",
@@ -792,7 +792,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5795550": {
         "appid": "5795550",
@@ -805,7 +805,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5830580": {
         "appid": "5830580",
@@ -818,7 +818,7 @@
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5867140": {
         "appid": "5867140",
@@ -831,7 +831,7 @@
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       },
       "5899660": {
         "appid": "5899660",
@@ -844,7 +844,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:22:47.124Z"
+        "checked": "2026-12-26T19:25:23.681Z"
       }
     },
     "news": [
@@ -1352,7 +1352,7 @@
       ]
     },
     "alerts": {},
-    "updated": "2026-12-26T19:22:47.124Z",
+    "updated": "2026-12-26T19:25:23.681Z",
     "config": {
       "country": "NL",
       "notifications": {
