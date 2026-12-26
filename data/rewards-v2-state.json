@@ -3,13 +3,13 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-26T17:53:55.678Z",
-      "lastSuccess": "2026-12-26T17:53:55.678Z",
+      "checked": "2026-12-26T18:12:02.712Z",
+      "lastSuccess": "2026-12-26T18:12:02.713Z",
       "sources": [
         {
-          "name": "HowToVideoGame",
+          "name": "Dexerto",
           "ok": true,
-          "detail": "11 codes"
+          "detail": "5 codes"
         },
         {
           "name": "UrGameTips",
@@ -17,21 +17,21 @@
           "detail": "48 codes"
         },
         {
+          "name": "HowToVideoGame",
+          "ok": true,
+          "detail": "11 codes"
+        },
+        {
           "name": "TimeSaver",
           "ok": true,
           "detail": "48 codes"
-        },
-        {
-          "name": "Dexerto",
-          "ok": true,
-          "detail": "5 codes"
         }
       ]
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-26T17:53:56.073Z",
-      "lastSuccess": "2026-12-26T17:53:56.073Z",
+      "checked": "2026-12-26T18:12:03.173Z",
+      "lastSuccess": "2026-12-26T18:12:03.173Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -52,11 +52,32 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-26T17:53:57.560Z",
-      "lastSuccess": "2026-12-26T17:53:57.560Z",
+      "checked": "2026-12-26T18:12:04.539Z",
+      "lastSuccess": "2026-12-26T18:12:04.539Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-26T17:53:01.747Z",
-      "count": 1
+      "sourceScan": "2026-12-26T18:12:02.197Z",
+      "count": 2
+    },
+    "events-poe2": {
+      "status": "ok",
+      "checked": "2026-12-26T18:12:04.651Z",
+      "lastSuccess": "2026-12-26T18:12:04.651Z",
+      "source": "Officiële Steam-aankondigingen",
+      "count": 0
+    },
+    "events-phasmo": {
+      "status": "ok",
+      "checked": "2026-12-26T18:12:04.727Z",
+      "lastSuccess": "2026-12-26T18:12:04.727Z",
+      "source": "Officiële Steam-aankondigingen",
+      "count": 0
+    },
+    "events-palia": {
+      "status": "ok",
+      "checked": "2026-12-26T18:12:04.765Z",
+      "lastSuccess": "2026-12-26T18:12:04.765Z",
+      "source": "Officiële Steam-aankondigingen",
+      "count": 0
     }
   },
   "campaigns": [
@@ -125,8 +146,180 @@
       ],
       "available": true,
       "notified": true
+    },
+    {
+      "id": "d29dc79b-5b55-4ed3-8b55-da1606c5aa98",
+      "gameId": "palia",
+      "title": "Beyond the Veil",
+      "description": "Bundle up for Winter’s Echo: Beyond the Veil (patch 0.209) Twitch Drops! Tune in to your favorite Palia creators and earn rewards to help you celebrate Haute Holidays, collect a frosty new Snowpod, an",
+      "start": "2026-12-08T18:00:00.000Z",
+      "end": "2026-12-29T17:59:59.999Z",
+      "first_seen": "2026-12-08T19:16:01.878Z",
+      "source": "https://ttv-alerts.com/drops/palia#campaign-d29dc79b-5b55-4ed3-8b55-da1606c5aa98",
+      "link": "https://accounts.palia.com/",
+      "watch": "https://www.twitch.tv/directory/category/palia",
+      "restricted": false,
+      "channels": [],
+      "drops": [
+        {
+          "id": "ab4e91ef-ef8d-11f1-a893-0a58a9feac02",
+          "name": "Tier One",
+          "minutes": 60,
+          "subs": 0,
+          "repeat": null,
+          "requires": [],
+          "eventTriggered": false,
+          "rewards": [
+            {
+              "name": "1x Angelfish",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c75ef6f0-f807-414f-aa60-43ddf907dd72.png"
+            },
+            {
+              "name": "3x Mirror Carp",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8f346b17-e468-40fd-a362-f1bc9523cc00.png"
+            },
+            {
+              "name": "10x Stuffed Cabbage Rolls",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b93d8138-4261-46d3-b572-210af1f7dfd4.png"
+            },
+            {
+              "name": "5x Sushi",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/96a027d9-c629-4dd5-ac5d-423b8a279fac.png"
+            }
+          ],
+          "end": "2026-12-29T17:59:59.999Z"
+        },
+        {
+          "id": "c19c6b00-ef8d-11f1-a827-0a58a9feac02",
+          "name": "Tier Two",
+          "minutes": 180,
+          "subs": 0,
+          "repeat": null,
+          "requires": [],
+          "eventTriggered": false,
+          "rewards": [
+            {
+              "name": "1x Fancypod Prize Bag",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ee7680dd-35ef-4e1a-a416-23a75f861bdc.png"
+            },
+            {
+              "name": "1x Shinypod Prize Bag",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5df1fb80-e0ef-4f1e-aa5a-ffa41d1d29c3.png"
+            },
+            {
+              "name": "1x Klaus the Snowpod",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fabe09ce-405e-4d81-b361-aa25aef53187.png"
+            }
+          ],
+          "end": "2026-12-29T17:59:59.999Z"
+        },
+        {
+          "id": "d4d7cfba-ef8d-11f1-bd2e-0a58a9feac02",
+          "name": "Tier Three",
+          "minutes": 360,
+          "subs": 0,
+          "repeat": null,
+          "requires": [],
+          "eventTriggered": false,
+          "rewards": [
+            {
+              "name": "1x Snowman Giga Plush",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/733380b2-72a1-47ae-a650-9b5a0f995ed1.png"
+            }
+          ],
+          "end": "2026-12-29T17:59:59.999Z"
+        }
+      ],
+      "available": true,
+      "notified": false
     }
   ],
   "reminders": {},
-  "updated": "2026-12-26T17:53:57.560Z"
+  "updated": "2026-12-26T18:12:04.765Z",
+  "events": [
+    {
+      "id": "poe2:295712334915045369",
+      "gameId": "poe2",
+      "type": "reward",
+      "title": "Gratis Conquerors of Wraeclast Mystery Box",
+      "description": "Open de winkel IN de game; de box verschijnt in je Microtransaction Stash. Account moet vóór 24 december 2026 zijn aangemaakt; één box per account. Geen aankoop nodig.",
+      "start": "2026-12-24T21:10:55Z",
+      "end": "2027-01-08T10:00:00Z",
+      "publishedAt": "2026-12-24T21:10:55Z",
+      "source": "https://store.steampowered.com/news/app/2694490/view/295712334915045369",
+      "first_seen": "2026-12-26T18:12:04.540Z",
+      "notified": false
+    },
+    {
+      "id": "poe2:561424071056688573",
+      "gameId": "poe2",
+      "type": "reward",
+      "title": "Refer a Friend — cosmetische beloningen",
+      "description": "Nodig vrienden uit of gebruik hun referralcode. Nieuwe personages sinds 11 december 2026: bereik level 10 voor de helmdecoratie; verwijzers verdienen de Twilight Order Cloak bij 1, 3 of 5 vrienden. Geen einddatum gemeld.",
+      "start": "2026-12-11",
+      "end": null,
+      "publishedAt": "2026-12-12T23:00:44Z",
+      "source": "https://store.steampowered.com/news/app/2694490/view/561424071056688573",
+      "dateOnly": true,
+      "claim": "https://pathofexile2.com/my-account/refer-a-friend",
+      "first_seen": "2026-12-26T18:12:04.540Z",
+      "notified": false
+    },
+    {
+      "id": "palia:395917426120720890",
+      "gameId": "palia",
+      "type": "reward",
+      "title": "12 Nights of Winterlights",
+      "description": "Log elke dag in tussen 19:00 en de volgende dag 19:00 Nederlandse tijd. Ontvang onder meer Sandy Paws-cadeaus, Snowpods, wallpapers en Tailor Tickets. Gemiste dagen zijn niet in te halen.",
+      "start": "2026-12-24T18:00:00Z",
+      "end": "2027-01-05T18:00:00Z",
+      "publishedAt": "2026-12-18T18:01:51Z",
+      "source": "https://store.steampowered.com/news/app/2707930/view/395917426120720890",
+      "claim": "https://palia.com/news/12-nights-of-winterlights-2027",
+      "first_seen": "2026-12-26T18:12:04.540Z",
+      "notified": false
+    },
+    {
+      "id": "phasmo:719048701512780930",
+      "gameId": "phasmo",
+      "type": "event",
+      "title": "Winter’s Jest",
+      "description": "Voltooi Community Challenges voor onder andere de Krampus Watch ID Card & Badge. De ontwikkelaar meldt ook afzonderlijke Double XP-weekenden.",
+      "start": "2026-12-08",
+      "end": "2027-01-05",
+      "publishedAt": "2026-12-01T15:03:18Z",
+      "source": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
+      "dateOnly": true,
+      "first_seen": "2026-12-26T18:12:04.540Z",
+      "notified": false
+    },
+    {
+      "id": "phasmo:doublexp:2026-12-25",
+      "gameId": "phasmo",
+      "type": "event",
+      "title": "Double XP — Winter’s Jest",
+      "description": "Verdien dubbele XP tijdens het feestweekend. De bron vermeldt alleen kalenderdatums; controleer de game voor de exacte tijden.",
+      "start": "2026-12-25",
+      "end": "2026-12-28",
+      "publishedAt": "2026-12-01T15:03:18Z",
+      "source": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
+      "dateOnly": true,
+      "first_seen": "2026-12-26T18:12:04.540Z",
+      "notified": false
+    },
+    {
+      "id": "phasmo:doublexp:2027-01-01",
+      "gameId": "phasmo",
+      "type": "event",
+      "title": "Double XP — Winter’s Jest",
+      "description": "Verdien dubbele XP tijdens het feestweekend. De bron vermeldt alleen kalenderdatums; controleer de game voor de exacte tijden.",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "publishedAt": "2026-12-01T15:03:18Z",
+      "source": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
+      "dateOnly": true,
+      "first_seen": "2026-12-26T18:12:04.540Z",
+      "notified": false
+    }
+  ]
 }
