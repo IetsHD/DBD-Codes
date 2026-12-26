@@ -1,3 +1,4 @@
+import {parsePaliaLogin,mergeLoginSchedules} from './v4-features.mjs';
 const apps={poe2:2694490,palia:2707930,phasmo:739630};
 const iso=()=>new Date().toISOString();
 const steam=(game,id)=>`https://store.steampowered.com/news/app/${apps[game]}/view/${id}`;
@@ -38,7 +39,7 @@ export async function collectEvents(m,fetcher=fetch){
  for(const e of verified)upsert(e);
  const results=await Promise.all(Object.entries(apps).map(async ([game,app])=>{
  const key='events-'+game,old=m.checks[key]||{};
- try{const r=await fetcher(`https://store.steampowered.com/feeds/news/app/${app}/?l=english`,{signal:AbortSignal.timeout(20000),headers:{Accept:'application/rss+xml, application/xml, text/xml'}});if(!r.ok)throw Error('HTTP '+r.status);const items=parseNews(await r.text(),game);items.forEach(upsert);m.checks[key]={status:'ok',checked:iso(),lastSuccess:iso(),source:'Officiële Steam-aankondigingen',count:items.length};console.log(game+': '+items.length+' nieuwe mogelijke aankondigingen');return true}
+ try{const r=await fetcher(`https://store.steampowered.com/feeds/news/app/${app}/?l=english`,{signal:AbortSignal.timeout(20000),headers:{Accept:'application/rss+xml, application/xml, text/xml'}});if(!r.ok)throw Error('HTTP '+r.status);const xml=await r.text(),items=parseNews(xml,game);items.forEach(upsert);if(game==='palia')m.dailySchedules=mergeLoginSchedules(m.dailySchedules,parsePaliaLogin(xml));m.checks[key]={status:'ok',checked:iso(),lastSuccess:iso(),source:'Officiële Steam-aankondigingen',count:items.length};console.log(game+': '+items.length+' nieuwe mogelijke aankondigingen');return true}
  catch(e){m.checks[key]={...old,status:'error',checked:iso(),error:String(e.message).slice(0,200)};console.warn(game+': '+e.message);return false}
  }));return results.every(Boolean);
 }

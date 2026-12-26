@@ -1,0 +1,42 @@
+{
+  "dbd": {
+    "code": true,
+    "drop": true,
+    "reward": true,
+    "event": true,
+    "reminder": true,
+    "daily": true
+  },
+  "ddv": {
+    "code": true,
+    "drop": true,
+    "reward": true,
+    "event": true,
+    "reminder": true,
+    "daily": true
+  },
+  "poe2": {
+    "code": true,
+    "drop": true,
+    "reward": true,
+    "event": true,
+    "reminder": true,
+    "daily": true
+  },
+  "palia": {
+    "code": true,
+    "drop": true,
+    "reward": true,
+    "event": true,
+    "reminder": true,
+    "daily": true
+  },
+  "phasmo": {
+    "code": true,
+    "drop": true,
+    "reward": true,
+    "event": true,
+    "reminder": true,
+    "daily": true
+  }
+}
