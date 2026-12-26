@@ -35,3 +35,40 @@ body .check input,body input[type=radio]{accent-color:var(--v6-accent)}
 .center-hero{margin-bottom:14px}.module-card{min-height:100px}.v6-announcement,.v6-event{box-shadow:var(--shadow)}
 @media(max-width:1050px){.v6-top-actions{max-width:50%}.v6-settings-grid{grid-template-columns:1fr}}
 @media(max-width:740px){.v6-top-actions{max-width:none;justify-content:flex-start}.topbar{flex-wrap:wrap}.v6-top-actions .refresh{flex-basis:auto;max-width:100%;text-align:left;flex:1;font-size:11px}.v6-top-actions .v6-search-button kbd{display:none}.v6-search-button{min-height:35px;padding:7px 10px}.v6-language button{padding:8px 10px}.v6-settings-grid{grid-template-columns:1fr}.v6-inbox-row{grid-template-columns:9px minmax(0,1fr);gap:8px}.v6-inbox-row .actions{grid-column:2;justify-content:flex-start}.v6-order-row button{min-width:44px;min-height:38px}.v6-search-dialog{top:3vh;max-height:90vh}.v6-game-choice{min-height:52px}.v6-game-choice input{width:21px;height:21px}}
+
+/* V6.1 — two compact, keyboard-accessible navigation groups. */
+.sidebar #nav{display:grid;align-content:start;gap:4px;overflow:visible}
+.sidebar #nav .nav-group{min-width:0;margin:0;padding:0;border:0}
+.sidebar #nav .nav-group summary{list-style:none;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;cursor:pointer;color:var(--muted);font-size:14px;line-height:1.35;min-height:38px;user-select:none}
+.sidebar #nav .nav-group summary::-webkit-details-marker{display:none}
+.sidebar #nav .nav-group summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sidebar #nav .nav-group summary:hover,.sidebar #nav .nav-group[open]>summary{color:var(--text);background:var(--panel2)}
+.sidebar #nav .nav-group.has-active>summary{color:var(--accent);font-weight:650}
+.sidebar #nav .nav-group-icon{flex:0 0 19px;text-align:center;font-size:16px}
+.sidebar #nav .nav-group-label{flex:1;min-width:0;white-space:nowrap}
+.sidebar #nav .nav-chevron{width:7px;height:7px;flex-shrink:0;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);margin-right:3px}
+.sidebar #nav .nav-group[open] .nav-chevron{transform:rotate(45deg)}
+.sidebar #nav .nav-group:not([open]) .nav-group-links{display:none}
+.sidebar #nav .nav-group-links{display:grid;gap:2px;margin:4px 0 6px 19px;padding:1px 0 1px 9px;border-left:1px solid var(--stroke)}
+.sidebar #nav .nav-group-links>a{font-size:13px;min-height:32px;padding:7px 8px;gap:7px;white-space:normal;line-height:1.35}
+.sidebar #nav .nav-group-links>a span{flex:0 0 14px;width:14px;font-size:13px}
+.sidebar #nav .nav-group-links>a.active{box-shadow:inset 2px 0 0 var(--accent)}
+html[data-motion="on"] .sidebar #nav .nav-group summary{transition:background-color .17s ease,color .17s ease}
+html[data-motion="on"] .sidebar #nav .nav-chevron{transition:transform .18s ease}
+@media (max-width:1050px){.sidebar #nav .nav-group summary{font-size:13px;gap:7px}.sidebar #nav .nav-group-links{margin-left:14px;padding-left:7px}.sidebar #nav .nav-group-links>a{font-size:12px;padding:7px 6px}}
+@media (max-width:740px){
+ .sidebar{position:relative;inset:auto;overflow:visible;gap:8px}
+ .sidebar #nav{max-height:46vh;overflow-y:auto;overflow-x:hidden;grid-template-columns:1fr 1fr;align-items:start;padding:4px 2px}
+ .sidebar #nav .nav-group{grid-column:1/-1}
+ .sidebar #nav>a:first-child{grid-row:1;grid-column:1}
+ .sidebar #nav>a:last-child{grid-row:1;grid-column:2}
+ .sidebar #nav .nav-group summary{font-size:13px;min-height:38px}
+ .sidebar #nav .nav-group-links{grid-template-columns:repeat(2,minmax(0,1fr));margin-left:15px}
+ .sidebar #nav .nav-group-links>a{font-size:12px;min-height:36px}
+ .sidebar #nav .nav-group-links>a span{display:inline}
+ .sidebar-bottom{position:static;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+ .sidebar-bottom>a{display:inline-flex;align-items:center;margin-right:auto;padding:0 6px;font-size:12px}
+ .sidebar .brand{max-width:100%}
+}
+@media (max-width:350px){.sidebar #nav .nav-group-links{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.sidebar #nav .nav-group summary,.sidebar #nav .nav-chevron{transition:none!important}}
