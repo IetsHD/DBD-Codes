@@ -231,7 +231,7 @@
         }
       ],
       "available": true,
-      "notified": false
+      "notified": true
     }
   ],
   "reminders": {},
@@ -248,7 +248,7 @@
       "publishedAt": "2026-12-24T21:10:55Z",
       "source": "https://store.steampowered.com/news/app/2694490/view/295712334915045369",
       "first_seen": "2026-12-26T18:12:04.540Z",
-      "notified": false
+      "notified": true
     },
     {
       "id": "poe2:561424071056688573",
@@ -263,7 +263,7 @@
       "dateOnly": true,
       "claim": "https://pathofexile2.com/my-account/refer-a-friend",
       "first_seen": "2026-12-26T18:12:04.540Z",
-      "notified": false
+      "notified": true
     },
     {
       "id": "palia:395917426120720890",
@@ -277,7 +277,7 @@
       "source": "https://store.steampowered.com/news/app/2707930/view/395917426120720890",
       "claim": "https://palia.com/news/12-nights-of-winterlights-2027",
       "first_seen": "2026-12-26T18:12:04.540Z",
-      "notified": false
+      "notified": true
     },
     {
       "id": "phasmo:719048701512780930",
@@ -291,7 +291,7 @@
       "source": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
       "dateOnly": true,
       "first_seen": "2026-12-26T18:12:04.540Z",
-      "notified": false
+      "notified": true
     },
     {
       "id": "phasmo:doublexp:2026-12-25",
@@ -305,7 +305,7 @@
       "source": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
       "dateOnly": true,
       "first_seen": "2026-12-26T18:12:04.540Z",
-      "notified": false
+      "notified": true
     },
     {
       "id": "phasmo:doublexp:2027-01-01",
@@ -319,7 +319,7 @@
       "source": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
       "dateOnly": true,
       "first_seen": "2026-12-26T18:12:04.540Z",
-      "notified": false
+      "notified": true
     }
   ]
 }
