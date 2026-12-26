@@ -1,0 +1,132 @@
+{
+  "version": 2,
+  "checks": {
+    "dbd": {
+      "status": "ok",
+      "checked": "2026-12-26T17:53:55.678Z",
+      "lastSuccess": "2026-12-26T17:53:55.678Z",
+      "sources": [
+        {
+          "name": "HowToVideoGame",
+          "ok": true,
+          "detail": "11 codes"
+        },
+        {
+          "name": "UrGameTips",
+          "ok": true,
+          "detail": "48 codes"
+        },
+        {
+          "name": "TimeSaver",
+          "ok": true,
+          "detail": "48 codes"
+        },
+        {
+          "name": "Dexerto",
+          "ok": true,
+          "detail": "5 codes"
+        }
+      ]
+    },
+    "ddv": {
+      "status": "partial",
+      "checked": "2026-12-26T17:53:56.073Z",
+      "lastSuccess": "2026-12-26T17:53:56.073Z",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "ok": true,
+          "detail": "32 codes"
+        },
+        {
+          "name": "Valley Creator HQ",
+          "ok": true,
+          "detail": "33 codes"
+        },
+        {
+          "name": "Dreamlight Valley Wiki",
+          "ok": false,
+          "detail": "HTTP 403"
+        }
+      ]
+    },
+    "drops": {
+      "status": "ok",
+      "checked": "2026-12-26T17:53:57.560Z",
+      "lastSuccess": "2026-12-26T17:53:57.560Z",
+      "source": "TTV Alerts",
+      "sourceScan": "2026-12-26T17:53:01.747Z",
+      "count": 1
+    }
+  },
+  "campaigns": [
+    {
+      "id": "1a1d232c-5459-4fc7-95df-112928339a2e",
+      "gameId": "dbd",
+      "title": "DbD | Terrifier",
+      "description": "Earn exclusive Twitch Drops by watching any channel streaming Dead by Daylight until December 31 to celebrate the release of the new Terrifier Chapter.",
+      "start": "2026-12-22T16:01:00.000Z",
+      "end": "2027-01-01T04:59:59.999Z",
+      "first_seen": "2026-12-21T16:07:02.403Z",
+      "source": "https://ttv-alerts.com/drops/dead-by-daylight#campaign-1a1d232c-5459-4fc7-95df-112928339a2e",
+      "link": "https://account.bhvr.com/twitch/dbd",
+      "watch": "https://www.twitch.tv/directory/category/dead-by-daylight",
+      "restricted": false,
+      "channels": [],
+      "drops": [
+        {
+          "id": "8c9efb59-e785-11f1-beef-0a58a9feac02",
+          "name": "Season's Beatings Badge",
+          "minutes": 60,
+          "subs": 0,
+          "repeat": null,
+          "requires": [],
+          "eventTriggered": false,
+          "rewards": [
+            {
+              "name": "Season's Beatings Badge",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b1b96f69-ef32-400b-b609-49c533785209.png"
+            }
+          ],
+          "end": "2027-01-01T04:59:59.999Z"
+        },
+        {
+          "id": "99018b31-e785-11f1-9c07-0a58a9feac02",
+          "name": "Christmas Clown Charm",
+          "minutes": 180,
+          "subs": 0,
+          "repeat": null,
+          "requires": [],
+          "eventTriggered": false,
+          "rewards": [
+            {
+              "name": "Christmas Clown Charm",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f9e1f2f2-1ba1-4157-b7de-778f5f08a11c.png"
+            }
+          ],
+          "end": "2027-01-01T04:59:59.999Z"
+        },
+        {
+          "id": "a47a637d-e785-11f1-ab91-0a58a9feac02",
+          "name": "Art Claus' Wonderland Banner",
+          "minutes": 360,
+          "subs": 0,
+          "repeat": null,
+          "requires": [],
+          "eventTriggered": false,
+          "rewards": [
+            {
+              "name": "Art Claus Banner",
+              "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9475979e-b08b-400d-8051-69045bb2d775.png"
+            }
+          ],
+          "end": "2027-01-01T04:59:59.999Z"
+        }
+      ],
+      "available": true,
+      "notified": true
+    }
+  ],
+  "reminders": {},
+  "updated": "2026-12-26T17:53:57.560Z"
+}
