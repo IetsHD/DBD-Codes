@@ -3,26 +3,26 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-26T18:40:49.207Z",
-      "lastSuccess": "2026-12-26T18:40:49.208Z",
+      "checked": "2026-12-26T19:08:47.324Z",
+      "lastSuccess": "2026-12-26T19:08:47.324Z",
       "sources": [
-        {
-          "name": "Dexerto",
-          "ok": true,
-          "detail": "5 codes"
-        },
         {
           "name": "HowToVideoGame",
           "ok": true,
           "detail": "11 codes"
         },
         {
-          "name": "UrGameTips",
+          "name": "Dexerto",
+          "ok": true,
+          "detail": "5 codes"
+        },
+        {
+          "name": "TimeSaver",
           "ok": true,
           "detail": "48 codes"
         },
         {
-          "name": "TimeSaver",
+          "name": "UrGameTips",
           "ok": true,
           "detail": "48 codes"
         }
@@ -30,8 +30,8 @@
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-26T18:40:49.661Z",
-      "lastSuccess": "2026-12-26T18:40:49.661Z",
+      "checked": "2026-12-26T19:08:48.034Z",
+      "lastSuccess": "2026-12-26T19:08:48.034Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -52,30 +52,30 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-26T18:40:50.817Z",
-      "lastSuccess": "2026-12-26T18:40:50.817Z",
+      "checked": "2026-12-26T19:08:48.606Z",
+      "lastSuccess": "2026-12-26T19:08:48.606Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-26T18:40:02.184Z",
+      "sourceScan": "2026-12-26T19:08:01.815Z",
       "count": 2
     },
     "events-poe2": {
       "status": "ok",
-      "checked": "2026-12-26T18:40:51.075Z",
-      "lastSuccess": "2026-12-26T18:40:51.075Z",
+      "checked": "2026-12-26T19:08:48.947Z",
+      "lastSuccess": "2026-12-26T19:08:48.947Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-phasmo": {
       "status": "ok",
-      "checked": "2026-12-26T18:40:51.079Z",
-      "lastSuccess": "2026-12-26T18:40:51.079Z",
+      "checked": "2026-12-26T19:08:48.949Z",
+      "lastSuccess": "2026-12-26T19:08:48.949Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-palia": {
       "status": "ok",
-      "checked": "2026-12-26T18:40:51.145Z",
-      "lastSuccess": "2026-12-26T18:40:51.145Z",
+      "checked": "2026-12-26T19:08:49.169Z",
+      "lastSuccess": "2026-12-26T19:08:49.169Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     }
@@ -237,7 +237,7 @@
   "reminders": {
     "daily:palia-winterlights-2026-03": "2026-12-26T18:40:52.799Z"
   },
-  "updated": "2026-12-26T18:40:51.145Z",
+  "updated": "2026-12-26T19:08:50.485Z",
   "events": [
     {
       "id": "poe2:295712334915045369",
@@ -324,5 +324,1835 @@
       "notified": true
     }
   ],
-  "dailySchedules": []
+  "dailySchedules": [],
+  "commandCenter": {
+    "checks": {
+      "Steam": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 10
+      },
+      "Epic": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 2
+      },
+      "GOG": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 40
+      },
+      "app:5460950": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5783200": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5899660": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5867140": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5707380": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5781860": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5830580": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5674030": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5335700": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "app:5795550": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 1
+      },
+      "news:2707930": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 8
+      },
+      "news:381210": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 8
+      },
+      "news:2694490": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 8
+      },
+      "news:1401590": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 8
+      },
+      "news:739630": {
+        "status": "ok",
+        "checked": "2026-12-26T19:08:49.170Z",
+        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "count": 8
+      }
+    },
+    "deals": {
+      "Steam": [
+        {
+          "id": "Steam:1086940",
+          "store": "Steam",
+          "title": "Baldur's Gate 3",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+          "link": "https://store.steampowered.com/app/1086940/",
+          "original": 59.99,
+          "price": 38.99,
+          "currency": "EUR",
+          "appid": "1086940",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:1245620",
+          "store": "Steam",
+          "title": "ELDEN RING",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+          "link": "https://store.steampowered.com/app/1245620/",
+          "original": 59.99,
+          "price": 38.99,
+          "currency": "EUR",
+          "appid": "1245620",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:1091500",
+          "store": "Steam",
+          "title": "Cyberpunk 2077",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+          "link": "https://store.steampowered.com/app/1091500/",
+          "original": 59.99,
+          "price": 17.99,
+          "currency": "EUR",
+          "appid": "1091500",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:2406770",
+          "store": "Steam",
+          "title": "Bodycam",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+          "link": "https://store.steampowered.com/app/2406770/",
+          "original": 33.32,
+          "price": 24.99,
+          "currency": "EUR",
+          "appid": "2406770",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:4530370",
+          "store": "Steam",
+          "title": "Football Manager 27",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+          "link": "https://store.steampowered.com/app/4530370/",
+          "original": 59.99,
+          "price": 47.99,
+          "currency": "EUR",
+          "appid": "4530370",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:2483190",
+          "store": "Steam",
+          "title": "Forza Horizon 6",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
+          "link": "https://store.steampowered.com/app/2483190/",
+          "original": 69.99,
+          "price": 52.49,
+          "currency": "EUR",
+          "appid": "2483190",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:3768760",
+          "store": "Steam",
+          "title": "007 First Light",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg?t=1796919836",
+          "link": "https://store.steampowered.com/app/3768760/",
+          "original": 69.99,
+          "price": 34.99,
+          "currency": "EUR",
+          "appid": "3768760",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:1174180",
+          "store": "Steam",
+          "title": "Red Dead Redemption 2",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+          "link": "https://store.steampowered.com/app/1174180/",
+          "original": 59.99,
+          "price": 14.99,
+          "currency": "EUR",
+          "appid": "1174180",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:3321460",
+          "store": "Steam",
+          "title": "Crimson Desert Enhanced",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+          "link": "https://store.steampowered.com/app/3321460/",
+          "original": 69.99,
+          "price": 55.99,
+          "currency": "EUR",
+          "appid": "3321460",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:3240220",
+          "store": "Steam",
+          "title": "Grand Theft Auto V Enhanced",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+          "link": "https://store.steampowered.com/app/3240220/",
+          "original": 29.99,
+          "price": 14.99,
+          "currency": "EUR",
+          "appid": "3240220",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        }
+      ],
+      "Epic": [
+        {
+          "id": "Epic:c44e9c5a41fd409baca8acb28887ecd8:2026-12-27T16:00:00.000Z",
+          "store": "Epic",
+          "title": "Mystery Game 12 - Holiday Sale 2026",
+          "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+          "link": "https://store.epicgames.com/nl/free-games",
+          "original": null,
+          "price": 0,
+          "currency": "EUR",
+          "free": true,
+          "upcoming": true,
+          "start": "2026-12-27T16:00:00.000Z",
+          "end": "2026-12-28T16:00:00.000Z"
+        },
+        {
+          "id": "Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z",
+          "store": "Epic",
+          "title": "UNBEATABLE",
+          "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+          "link": "https://store.epicgames.com/nl/p/unbeatable-e0ea49",
+          "original": null,
+          "price": 0,
+          "currency": "EUR",
+          "free": true,
+          "upcoming": false,
+          "start": "2026-12-26T16:00:00.000Z",
+          "end": "2026-12-27T16:00:00.000Z"
+        }
+      ],
+      "GOG": [
+        {
+          "id": "GOG:1948839141",
+          "store": "GOG",
+          "title": "Apocalipsis: Wormwood Edition",
+          "image": "https://images.gog-statics.com/0a342a76ed1894f65d74ffbed39e2a8e27a72d34c80c85a2d7701a04a172a43c.png",
+          "link": "https://www.gog.com/en/game/apocalipsis_wormwood_edition",
+          "original": 9.99,
+          "price": 0.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:2130069707",
+          "store": "GOG",
+          "title": "As Long As She Forgot",
+          "image": "https://images.gog-statics.com/0969f4c9d8bc1960d8cfde6ad4618ac22cb90919e26efc37fd41ebab5afe5d15.png",
+          "link": "https://www.gog.com/en/game/as_long_as_she_forgot",
+          "original": 5.99,
+          "price": 0.29,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1091409855",
+          "store": "GOG",
+          "title": "Outward Definitive Edition",
+          "image": "https://images.gog-statics.com/7c4cd2e23abe549391b2a009eba3bc45c6096cb7c46a9d297c1054da64f2acb1.png",
+          "link": "https://www.gog.com/en/game/outward_definitive_edition",
+          "original": 39.99,
+          "price": 1.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1810099340",
+          "store": "GOG",
+          "title": "SPACE ACCIDENT",
+          "image": "https://images.gog-statics.com/12543a169e884194c7ae45725c1efd53dd54e727631793fd112af463c3f64d0b.png",
+          "link": "https://www.gog.com/en/game/space_accident",
+          "original": 14.79,
+          "price": 0.75,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1254210921",
+          "store": "GOG",
+          "title": "The Black Within",
+          "image": "https://images.gog-statics.com/262b0d8e8b804ce84f62db51e51ad336db43a54ba68f008fc03de7c90ba3683b.png",
+          "link": "https://www.gog.com/en/game/the_black_within",
+          "original": 9.99,
+          "price": 0.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:2137859649",
+          "store": "GOG",
+          "title": "The Green Light",
+          "image": "https://images.gog-statics.com/c0f4edbee6827b4b9533f63fa86562b55e206f24743015e103ea433154d9a7c3.png",
+          "link": "https://www.gog.com/en/game/the_green_light",
+          "original": 9.99,
+          "price": 0.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1116827902",
+          "store": "GOG",
+          "title": "War Hospital",
+          "image": "https://images.gog-statics.com/2eb4df3a485da22503f23f2fd888027b862be6bcb2e4efbe92f9832bb907c8cc.png",
+          "link": "https://www.gog.com/en/game/war_hospital",
+          "original": 29.99,
+          "price": 1.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1599346921",
+          "store": "GOG",
+          "title": "Warhammer: Chaosbane",
+          "image": "https://images.gog-statics.com/f131a2e5b1b6f5586bc940dbf942d2d22bcbc8cb5515444554089459249a28a6.png",
+          "link": "https://www.gog.com/en/game/warhammer_chaosbane",
+          "original": 29.99,
+          "price": 1.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1922431071",
+          "store": "GOG",
+          "title": "White Shadows",
+          "image": "https://images.gog-statics.com/b15fcd85a172f13f137ab3c46290ca2e9fe86de17c64124b82e2db3e2c344805.png",
+          "link": "https://www.gog.com/en/game/white_shadows",
+          "original": 19.99,
+          "price": 0.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1462182139",
+          "store": "GOG",
+          "title": "Euphoria: Supreme Mechanics",
+          "image": "https://images.gog-statics.com/eab19dfa2c4bb8fa0dfa0b97dbd9d0cb710884c8dfdc4c23a479d82841ed8ccf.png",
+          "link": "https://www.gog.com/en/game/euphoria_supreme_mechanics",
+          "original": 19.99,
+          "price": 1.19,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1207667163",
+          "store": "GOG",
+          "title": "The Way",
+          "image": "https://images.gog-statics.com/4f6c3d9fc73ac9cdad653ee0603d5f80dc11a9e74f12919dc238f6779e146998.png",
+          "link": "https://www.gog.com/en/game/the_way",
+          "original": 14.99,
+          "price": 0.89,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1638321975",
+          "store": "GOG",
+          "title": "Cyberpunk SFX",
+          "image": "https://images.gog-statics.com/500e5247642a9d27fc73a09db334e14461d6c0165c9af8917e8b855694bb2d94.png",
+          "link": "https://www.gog.com/en/game/cyberpunk_sfx",
+          "original": 9.99,
+          "price": 0.69,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1321737474",
+          "store": "GOG",
+          "title": "Hell Division",
+          "image": "https://images.gog-statics.com/6d18c97f714710995d79d7dd187b0342dd1c680e260a31fa075f0c4fd9466094.png",
+          "link": "https://www.gog.com/en/game/hell_division",
+          "original": 9.99,
+          "price": 0.69,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1323998332",
+          "store": "GOG",
+          "title": "Inquisitor’s Heart and Soul",
+          "image": "https://images.gog-statics.com/b23d224dd8bec299e3c18e423297c2f7a5610613db511d42306e11fc71bbbe9b.png",
+          "link": "https://www.gog.com/en/game/inquisitors_heart_and_soul",
+          "original": 9.99,
+          "price": 0.69,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1848744423",
+          "store": "GOG",
+          "title": "Mordheim: City of the Damned",
+          "image": "https://images.gog-statics.com/883e6d09daaf73b4ed7fa623273204c4af18d8a408ae31b556920cd6c0459ed0.png",
+          "link": "https://www.gog.com/en/game/mordheim_city_of_the_damned",
+          "original": 19.99,
+          "price": 1.39,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1613568205",
+          "store": "GOG",
+          "title": "Onde",
+          "image": "https://images.gog-statics.com/edb847b211fdf1c66fab2cb91267c7ef24aa0928e530477e43680fdfb86ff42c.png",
+          "link": "https://www.gog.com/en/game/onde",
+          "original": 11.99,
+          "price": 0.85,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1249359495",
+          "store": "GOG",
+          "title": "PolyClassic: Wild",
+          "image": "https://images.gog-statics.com/da3dfdd6592fb6068907abe93ce54a6382c4c0899abe074e12631d05eab02175.png",
+          "link": "https://www.gog.com/en/game/polyclassic_wild",
+          "original": 9.99,
+          "price": 0.69,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1497661846",
+          "store": "GOG",
+          "title": "Roguebook",
+          "image": "https://images.gog-statics.com/a5db61a811a0f10475f8f728071e70fca45d4bf508ec6f9bbf4e0321bfde6a00.png",
+          "link": "https://www.gog.com/en/game/roguebook",
+          "original": 24.99,
+          "price": 1.75,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1877761297",
+          "store": "GOG",
+          "title": "The Wraith of the Galaxy",
+          "image": "https://images.gog-statics.com/cc211b50d0f88e710258cc17c2229fe612f2e041da08bd340b6a4d8eeb6682e5.png",
+          "link": "https://www.gog.com/en/game/the_wraith_of_the_galaxy",
+          "original": 9.99,
+          "price": 0.69,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1115004086",
+          "store": "GOG",
+          "title": "We are the Dwarves",
+          "image": "https://images.gog-statics.com/f3fc5110844e065535913fe2e32a78076d4339cc83edaa8735837d2120602c85.png",
+          "link": "https://www.gog.com/en/game/we_are_the_dwarves",
+          "original": 14.99,
+          "price": 1.05,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1170675521",
+          "store": "GOG",
+          "title": "Alice VR",
+          "image": "https://images.gog-statics.com/19a75d19f7bef65cc300e89a11b7061e2e9f13d8bbb2376a1a88f825a6ca6a1f.png",
+          "link": "https://www.gog.com/en/game/alice_vr",
+          "original": 9.99,
+          "price": 0.79,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1153735119",
+          "store": "GOG",
+          "title": "Attentat 1942",
+          "image": "https://images.gog-statics.com/3ba6b0d6efb3fd19eb52756e15aa99c01fa5f2eeecc1c038cb2c6dea57e649f4.png",
+          "link": "https://www.gog.com/en/game/attentat_1942",
+          "original": 8.99,
+          "price": 0.69,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1464526060",
+          "store": "GOG",
+          "title": "Endzone - A World Apart",
+          "image": "https://images.gog-statics.com/c753621e4ad80f0c4a016f8a58daa39d6bd277ce1e66876b27c468bbe8c64d41.png",
+          "link": "https://www.gog.com/en/game/endzone_a_world_apart",
+          "original": 24.99,
+          "price": 1.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1084856569",
+          "store": "GOG",
+          "title": "Jet Kave Adventure",
+          "image": "https://images.gog-statics.com/32abf667d00a0b88304344e7ec35aad85a595af569ed28ec1190a97286c3e4d9.png",
+          "link": "https://www.gog.com/en/game/jet_kave_adventure",
+          "original": 14.99,
+          "price": 1.19,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1765360308",
+          "store": "GOG",
+          "title": "Orbital Bullet – The 360° Rogue-lite",
+          "image": "https://images.gog-statics.com/a9a9be996196a743591fe777c471b4c765dc07c5b3c34ee5352b10d4113c2018.png",
+          "link": "https://www.gog.com/en/game/orbital_bullet_the_360_roguelite",
+          "original": 16.99,
+          "price": 1.35,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1295082534",
+          "store": "GOG",
+          "title": "The Tarnishing of Juxtia",
+          "image": "https://images.gog-statics.com/91ecc7fafb05fabdd1f11dbb119985193cd31957e5efba672a1c45bb4382dccc.png",
+          "link": "https://www.gog.com/en/game/the_tarnishing_of_juxtia",
+          "original": 22.69,
+          "price": 1.79,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1207658958",
+          "store": "GOG",
+          "title": "Atlantis 3: The New World",
+          "image": "https://images.gog-statics.com/0077048ad2213a74fe61f19e94621be5e409365951483c1fe60e71110002c596.png",
+          "link": "https://www.gog.com/en/game/atlantis_3_the_new_world",
+          "original": 9.09,
+          "price": 0.79,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1294416884",
+          "store": "GOG",
+          "title": "Atlantis Evolution",
+          "image": "https://images.gog-statics.com/82880d053bec582c86e51c33fbb8d6954b0af5b102061dc2e886b060576461af.png",
+          "link": "https://www.gog.com/en/game/atlantis_evolution",
+          "original": 9.99,
+          "price": 0.89,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1293657067",
+          "store": "GOG",
+          "title": "Cybernetic Fault",
+          "image": "https://images.gog-statics.com/73c4c5270ff04dd934b965331036238a6b0aa0e52649a96f423fff4ed75da60f.png",
+          "link": "https://www.gog.com/en/game/cybernetic_fault",
+          "original": 9.79,
+          "price": 0.89,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:2078420771",
+          "store": "GOG",
+          "title": "DISTRAINT 2",
+          "image": "https://images.gog-statics.com/41575f066ec29658ff1fb2517adad8af83eb9975f142cea2d8d3ec5b0171ed7e.png",
+          "link": "https://www.gog.com/en/game/distraint_2",
+          "original": 8.79,
+          "price": 0.79,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1520361304",
+          "store": "GOG",
+          "title": "Tower Hunter: Erza's Trial",
+          "image": "https://images.gog-statics.com/2039eb6c42bd533330a24a2c1064c15fefc6154472cd48b094ed8e77888c377f.png",
+          "link": "https://www.gog.com/en/game/tower_hunter_erzas_trial",
+          "original": 14.99,
+          "price": 1.35,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1207661333",
+          "store": "GOG",
+          "title": "1954 Alcatraz",
+          "image": "https://images.gog-statics.com/005222a9a49b3b47993b4e73f9b4a4c1d8306039a6ea205a437b23b2e73506d0.png",
+          "link": "https://www.gog.com/en/game/1954_alcatraz",
+          "original": 9.99,
+          "price": 0.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1442910587",
+          "store": "GOG",
+          "title": "A Fistful of Gun",
+          "image": "https://images.gog-statics.com/a46ca721f2c477e1f13353b2040a2c089da4ed052a7ffc896a022e9fa665a291.png",
+          "link": "https://www.gog.com/en/game/a_fistful_of_gun",
+          "original": 9.99,
+          "price": 0.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1207666213",
+          "store": "GOG",
+          "title": "A Golden Wake",
+          "image": "https://images.gog-statics.com/6b8617b8cd6ce994130c16175140871089fceaa15772e0951a8f9e02655fa6c2.png",
+          "link": "https://www.gog.com/en/game/a_golden_wake",
+          "original": 9.99,
+          "price": 0.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1268895261",
+          "store": "GOG",
+          "title": "A Juggler's Tale",
+          "image": "https://images.gog-statics.com/687c5fd448042d89676a4e79eefc24aab3a6df64052a221dec2d57ab14ad1034.png",
+          "link": "https://www.gog.com/en/game/a_jugglers_tale",
+          "original": 14.99,
+          "price": 1.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1207659150",
+          "store": "GOG",
+          "title": "A New Beginning: Final Cut",
+          "image": "https://images.gog-statics.com/89b5917e554aa64633003fe9da2f8f9425a2cfdc9cb4972a61b4ee57ed09a8ed.png",
+          "link": "https://www.gog.com/en/game/a_new_beginning",
+          "original": 9.99,
+          "price": 0.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1901367087",
+          "store": "GOG",
+          "title": "A Plague Tale: Innocence",
+          "image": "https://images.gog-statics.com/3987d42ccbd6c61f8a4881f3f48e40913f75e0254ed794653f6b8972d964b6dc.png",
+          "link": "https://www.gog.com/en/game/a_plague_tale_innocence",
+          "original": 39.99,
+          "price": 3.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1795196666",
+          "store": "GOG",
+          "title": "About a Boy",
+          "image": "https://images.gog-statics.com/6292a3b6ce1fa0825b7dcb278d7c2c5ce19de454e448f7a3964c669bb7f23514.png",
+          "link": "https://www.gog.com/en/game/about_a_boy",
+          "original": 9.99,
+          "price": 0.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1816205133",
+          "store": "GOG",
+          "title": "Absolver",
+          "image": "https://images.gog-statics.com/bf84cd495169f05f9e4fbea1536fbdeb3c8b77fdfacda4d10a09a027daca4886.png",
+          "link": "https://www.gog.com/en/game/absolver",
+          "original": 29.99,
+          "price": 2.99,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        },
+        {
+          "id": "GOG:1153685570",
+          "store": "GOG",
+          "title": "Ad Infinitum",
+          "image": "https://images.gog-statics.com/0fc8c5c8544d920a07326f23d58157d0ab52f3cd0523f63a6c802342e0170156.png",
+          "link": "https://www.gog.com/en/game/ad_infinitum",
+          "original": 34.99,
+          "price": 3.49,
+          "currency": "EUR",
+          "free": false,
+          "end": null
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "appid": "5783200",
+        "title": "Boom and Bust: A Minister's Dilemma",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798062460",
+        "link": "https://store.steampowered.com/app/5783200/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5460950",
+        "title": "Grind With Your Friends",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/e463e04dc1956b7c1d82f242f4ae8e6ec0e5834b/header.jpg?t=1798309742",
+        "link": "https://store.steampowered.com/app/5460950/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5899660",
+        "title": "小夜怪奇物语追加肉鸽模式：百夜异闻",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5899660/41e957797f4fb005f11d350c2557aab93be622d3/header.jpg?t=1797906811",
+        "link": "https://store.steampowered.com/app/5899660/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5707380",
+        "title": "Australian Rules Football Manager 2027",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707380/320f4cb16284087b71068d9f8c49c85c54453760/header.jpg?t=1797264495",
+        "link": "https://store.steampowered.com/app/5707380/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5867140",
+        "title": "NoBody Found Demo",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5867140/eefce5d990d982726c7449af571a1cbe7a449fce/header.jpg?t=1797855739",
+        "link": "https://store.steampowered.com/app/5867140/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5781860",
+        "title": "Shhh! Babanne's Junkyard",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798234270",
+        "link": "https://store.steampowered.com/app/5781860/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5335700",
+        "title": "In a Deep Green Drop",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335700/8611e78d4b30a7f58595f2ce497ba1d018efaf86/header.jpg?t=1796488801",
+        "link": "https://store.steampowered.com/app/5335700/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5830580",
+        "title": "Mineral Zone Demo",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830580/0093d4bc0ffc0069f566e63d6c7a3fd4741db7ed/header.jpg?t=1798135710",
+        "link": "https://store.steampowered.com/app/5830580/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5795550",
+        "title": "Room 『   』",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795550/350db0d368d616e6ec77b063a5384acd77962751/header.jpg?t=1797298507",
+        "link": "https://store.steampowered.com/app/5795550/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      },
+      {
+        "appid": "5674030",
+        "title": "Elsher",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674030/999400df80a555afdd1aca24da3b02285a6510f9/header.jpg?t=1797731914",
+        "link": "https://store.steampowered.com/app/5674030/",
+        "date": null,
+        "dateLabel": "Nog geen datum opgehaald"
+      }
+    ],
+    "recent": [
+      {
+        "appid": "5425390",
+        "title": "Nebula",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425390/1944748b917f95ffa1bbd18e409fabb6ef509104/header.jpg?t=1798308215",
+        "link": "https://store.steampowered.com/app/5425390/"
+      },
+      {
+        "appid": "810340",
+        "title": "World of Islands",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/810340/header.jpg?t=1798307496",
+        "link": "https://store.steampowered.com/app/810340/"
+      },
+      {
+        "appid": "5343140",
+        "title": "A.M.B.E.R. PROTOCOL",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343140/8abe2b7a0723da527d943db14bc290028fae181e/header.jpg?t=1798304825",
+        "link": "https://store.steampowered.com/app/5343140/"
+      },
+      {
+        "appid": "5309380",
+        "title": "Hidden Front",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/4a8cac5b10987dfd9459a5861455978547ea6670/header.jpg?t=1798302487",
+        "link": "https://store.steampowered.com/app/5309380/"
+      },
+      {
+        "appid": "4337870",
+        "title": "FOED - Fantasy Of Everlasting Dream",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4337870/0b943002d5cc4f652533669ca13b06e80a371165/header.jpg?t=1798293363",
+        "link": "https://store.steampowered.com/app/4337870/"
+      },
+      {
+        "appid": "5066730",
+        "title": "Look Again",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/4e066230f2606f32684262b58de35689cd86497c/header.jpg?t=1798292895",
+        "link": "https://store.steampowered.com/app/5066730/"
+      },
+      {
+        "appid": "5772680",
+        "title": "Diecast Collector: Tidy Up",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772680/f4a1b8e7b1c497a237f80940dfe4e8cef29d91d4/header.jpg?t=1798291906",
+        "link": "https://store.steampowered.com/app/5772680/"
+      },
+      {
+        "appid": "4740410",
+        "title": "A Game About Clicking A Rock",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4740410/e8a5e07929cc03b24375df9e3559667286eae53d/header.jpg?t=1798291434",
+        "link": "https://store.steampowered.com/app/4740410/"
+      },
+      {
+        "appid": "2520770",
+        "title": "骑士派对",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520770/header.jpg?t=1798289599",
+        "link": "https://store.steampowered.com/app/2520770/"
+      },
+      {
+        "appid": "4775510",
+        "title": "Phemx",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775510/169df70f304c9732baeae39dea3688756d243c23/header.jpg?t=1798288838",
+        "link": "https://store.steampowered.com/app/4775510/"
+      },
+      {
+        "appid": "5697060",
+        "title": "Life of Dotheg",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/66c0e474ab29431a059c0c122806ccd523e42c48/header.jpg?t=1798287884",
+        "link": "https://store.steampowered.com/app/5697060/"
+      },
+      {
+        "appid": "5690530",
+        "title": "Jiggliest Jelly",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/25bc582a76faa5c0531d219773b46d7e0d4d61a1/header.jpg?t=1798287782",
+        "link": "https://store.steampowered.com/app/5690530/"
+      }
+    ],
+    "apps": {
+      "5335700": {
+        "appid": "5335700",
+        "title": "In a Deep Green Drop",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335700/8611e78d4b30a7f58595f2ce497ba1d018efaf86/header.jpg?t=1796488801",
+        "link": "https://store.steampowered.com/app/5335700/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5460950": {
+        "appid": "5460950",
+        "title": "Grind With Your Friends",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/e463e04dc1956b7c1d82f242f4ae8e6ec0e5834b/header.jpg?t=1798309742",
+        "link": "https://store.steampowered.com/app/5460950/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5674030": {
+        "appid": "5674030",
+        "title": "Elsher",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674030/999400df80a555afdd1aca24da3b02285a6510f9/header.jpg?t=1797731914",
+        "link": "https://store.steampowered.com/app/5674030/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5707380": {
+        "appid": "5707380",
+        "title": "Australian Rules Football Manager 2027",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707380/320f4cb16284087b71068d9f8c49c85c54453760/header.jpg?t=1797264495",
+        "link": "https://store.steampowered.com/app/5707380/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5781860": {
+        "appid": "5781860",
+        "title": "Shhh! Babanne's Junkyard",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798234270",
+        "link": "https://store.steampowered.com/app/5781860/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5783200": {
+        "appid": "5783200",
+        "title": "Boom and Bust: A Minister's Dilemma",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798062460",
+        "link": "https://store.steampowered.com/app/5783200/",
+        "comingSoon": true,
+        "date": "2026-12-26",
+        "dateLabel": "26 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5795550": {
+        "appid": "5795550",
+        "title": "Room 『   』",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795550/350db0d368d616e6ec77b063a5384acd77962751/header.jpg?t=1797298507",
+        "link": "https://store.steampowered.com/app/5795550/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5830580": {
+        "appid": "5830580",
+        "title": "Mineral Zone Demo",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830580/0093d4bc0ffc0069f566e63d6c7a3fd4741db7ed/header.jpg?t=1798135710",
+        "link": "https://store.steampowered.com/app/5830580/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": 0,
+        "original": null,
+        "freeToPlay": true,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5867140": {
+        "appid": "5867140",
+        "title": "NoBody Found Demo",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5867140/eefce5d990d982726c7449af571a1cbe7a449fce/header.jpg?t=1797855739",
+        "link": "https://store.steampowered.com/app/5867140/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": 0,
+        "original": null,
+        "freeToPlay": true,
+        "checked": "2026-12-26T19:08:49.170Z"
+      },
+      "5899660": {
+        "appid": "5899660",
+        "title": "小夜怪奇物语追加肉鸽模式：百夜异闻",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5899660/41e957797f4fb005f11d350c2557aab93be622d3/header.jpg?t=1797906811",
+        "link": "https://store.steampowered.com/app/5899660/",
+        "comingSoon": true,
+        "date": "2026-12-27",
+        "dateLabel": "27 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-26T19:08:49.170Z"
+      }
+    },
+    "news": [
+      {
+        "id": "steamnews:2694490:295712334915045369",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box",
+        "link": "https://store.steampowered.com/news/app/2694490/view/295712334915045369",
+        "date": "2026-12-24T21:10:55.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:295712334915045540",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "Seasonal Winter Microtransactions 2026",
+        "link": "https://store.steampowered.com/news/app/2694490/view/295712334915045540",
+        "date": "2026-12-24T01:37:26.000Z",
+        "kind": "Release / seizoen",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:295712334915045536",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "Weapons of Mass Corruption",
+        "link": "https://store.steampowered.com/news/app/2694490/view/295712334915045536",
+        "date": "2026-12-23T23:49:43.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:392539724814746221",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "Art Wishes You a Very Bloody Holiday!",
+        "link": "https://store.steampowered.com/news/app/381210/view/392539724814746221",
+        "date": "2026-12-22T16:05:28.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:295712334915044530",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "ExileCon 2026: Behind The Scenes",
+        "link": "https://store.steampowered.com/news/app/2694490/view/295712334915044530",
+        "date": "2026-12-20T20:07:38.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:395917426120720890",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "The 12 Nights of Winterlights Event Returns!",
+        "link": "https://store.steampowered.com/news/app/2707930/view/395917426120720890",
+        "date": "2026-12-18T18:01:51.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:295712334915043788",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "1.0 Loading Screens",
+        "link": "https://store.steampowered.com/news/app/2694490/view/295712334915043788",
+        "date": "2026-12-17T23:00:09.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:295712334915043786",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "Path of Exile 2 Full Release - What We Are Working On",
+        "link": "https://store.steampowered.com/news/app/2694490/view/295712334915043786",
+        "date": "2026-12-17T20:48:52.000Z",
+        "kind": "Release / seizoen",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:759583093144158648",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Phasmophobia v0.21.1.0 - Patch Notes",
+        "link": "https://store.steampowered.com/news/app/739630/view/759583093144158648",
+        "date": "2026-12-17T20:34:41.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:716798261583677551",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "Live Balance Update | December 17, 2026",
+        "link": "https://store.steampowered.com/news/app/381210/view/716798261583677551",
+        "date": "2026-12-17T15:02:46.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:561424071056688756",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "958,000 Concurrent Players!",
+        "link": "https://store.steampowered.com/news/app/2694490/view/561424071056688756",
+        "date": "2026-12-14T03:14:48.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2694490:561424071056688651",
+        "appid": "2694490",
+        "game": "Path of Exile 2",
+        "title": "Path of Exile 2 1.0 Full Release is Here!",
+        "link": "https://store.steampowered.com/news/app/2694490/view/561424071056688651",
+        "date": "2026-12-13T03:26:58.000Z",
+        "kind": "Release / seizoen",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:716798261583675971",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "Live Balance Update | December 10, 2026",
+        "link": "https://store.steampowered.com/news/app/381210/view/716798261583675971",
+        "date": "2026-12-10T16:03:39.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:677391697473175620",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "Discover The ʻOhana Holidays Update!",
+        "link": "https://store.steampowered.com/news/app/1401590/view/677391697473175620",
+        "date": "2026-12-09T14:07:46.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:669509740326290906",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Patch Notes 0.209 – Winter's Echo: Beyond the Veil - Available Now",
+        "link": "https://store.steampowered.com/news/app/2707930/view/669509740326290906",
+        "date": "2026-12-08T18:21:41.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:692027738464192952",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "10.3.2 | Bugfix Patch",
+        "link": "https://store.steampowered.com/news/app/381210/view/692027738464192952",
+        "date": "2026-12-08T16:00:46.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:719049336226317374",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Phasmophobia v0.21.0.0 - December Update Patch Notes",
+        "link": "https://store.steampowered.com/news/app/739630/view/719049336226317374",
+        "date": "2026-12-08T12:00:48.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:719049336226318758",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "‘Ohana Holidays Update Patch Notes",
+        "link": "https://store.steampowered.com/news/app/1401590/view/719049336226318758",
+        "date": "2026-12-07T15:35:14.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:669509105613800838",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Palia Path Roadmap – Winter’s Echo 2026-2027",
+        "link": "https://store.steampowered.com/news/app/2707930/view/669509105613800838",
+        "date": "2026-12-01T17:57:22.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:692027103749606278",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "10.3.1 | Bugfix Patch",
+        "link": "https://store.steampowered.com/news/app/381210/view/692027103749606278",
+        "date": "2026-12-01T16:03:30.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:719048701512780930",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Announcing - Phasmophobia's December Update",
+        "link": "https://store.steampowered.com/news/app/739630/view/719048701512780930",
+        "date": "2026-12-01T15:03:18.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:719048701512779234",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Phasmophobia v0.20.0.0 - Compatibility Fix",
+        "link": "https://store.steampowered.com/news/app/739630/view/719048701512779234",
+        "date": "2026-11-26T19:02:22.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:692027037309731037",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "The Terrifier Chapter is now available on Steam!",
+        "link": "https://store.steampowered.com/news/app/381210/view/692027037309731037",
+        "date": "2026-11-24T21:20:20.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:692027037309730972",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "10.3.0 | Terrifier Patch Notes",
+        "link": "https://store.steampowered.com/news/app/381210/view/692027037309730972",
+        "date": "2026-11-24T17:01:39.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:719048635071856712",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Phasmophobia v0.20.0.0 - Resonance Patch Notes",
+        "link": "https://store.steampowered.com/news/app/739630/view/719048635071856712",
+        "date": "2026-11-24T11:45:35.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:381210:692026470007046870",
+        "appid": "381210",
+        "game": "Dead by Daylight",
+        "title": "Black Friday Arrives in The Fog",
+        "link": "https://store.steampowered.com/news/app/381210/view/692026470007046870",
+        "date": "2026-11-20T20:01:03.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:719048067771269186",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "Adventure awaits in Disney Dreamlight Valley: The Keepsake Sea!",
+        "link": "https://store.steampowered.com/news/app/1401590/view/719048067771269186",
+        "date": "2026-11-18T14:37:27.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:677389277779199642",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Announcing - Phasmophobia's Resonance Update Releases November 24th, 2026",
+        "link": "https://store.steampowered.com/news/app/739630/view/677389277779199642",
+        "date": "2026-11-17T15:00:10.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:677389277779198927",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "The Keepsake Sea Update Patch Notes",
+        "link": "https://store.steampowered.com/news/app/1401590/view/677389277779198927",
+        "date": "2026-11-16T19:30:37.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:685268529568554343",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Phasmophobia - Development Preview #22",
+        "link": "https://store.steampowered.com/news/app/739630/view/685268529568554343",
+        "date": "2026-11-02T11:48:09.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:669505930872753420",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Patch 0.208 - Fall's Faire: Hearty Homecoming - Available Now",
+        "link": "https://store.steampowered.com/news/app/2707930/view/669505930872753420",
+        "date": "2026-10-27T14:38:22.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:669505930872754819",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Something Warm and Wonderful Comes to Palia on October 27",
+        "link": "https://store.steampowered.com/news/app/2707930/view/669505930872754819",
+        "date": "2026-10-22T17:42:49.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:677386595815394826",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "Catch up on the Disney Dreamlight Valley 2026 Showcase Stream!",
+        "link": "https://store.steampowered.com/news/app/1401590/view/677386595815394826",
+        "date": "2026-10-21T17:42:48.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:739630:677386595815392081",
+        "appid": "739630",
+        "game": "Phasmophobia",
+        "title": "Ghost Hunts For Hearts Returns",
+        "link": "https://store.steampowered.com/news/app/739630/view/677386595815392081",
+        "date": "2026-10-16T13:00:52.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:684138824811415128",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Patch Notes 0.207 – Fall's Faire: Frights & Delights",
+        "link": "https://store.steampowered.com/news/app/2707930/view/684138824811415128",
+        "date": "2026-09-30T17:35:41.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:686391258373947713",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "Discover The Season of Scares Update!",
+        "link": "https://store.steampowered.com/news/app/1401590/view/686391258373947713",
+        "date": "2026-09-23T13:06:26.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:686391258373947715",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "Season of Scares Update: Oogie Boogie’s Halloween Event",
+        "link": "https://store.steampowered.com/news/app/1401590/view/686391258373947715",
+        "date": "2026-09-21T17:19:25.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:1401590:686391258373947717",
+        "appid": "1401590",
+        "game": "Disney Dreamlight Valley",
+        "title": "Season of Scares Update Patch Notes",
+        "link": "https://store.steampowered.com/news/app/1401590/view/686391258373947717",
+        "date": "2026-09-21T17:18:49.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:677382790920013126",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Cozy Dungeon Crawling Echo Expeditions Launches This Holiday Season",
+        "link": "https://store.steampowered.com/news/app/2707930/view/677382790920013126",
+        "date": "2026-09-09T15:00:28.000Z",
+        "kind": "Release / seizoen",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:2707930:697647721675228650",
+        "appid": "2707930",
+        "game": "Palia",
+        "title": "Patch 0.206 - Fall's Faire: Petals & Portraits - Available Now",
+        "link": "https://store.steampowered.com/news/app/2707930/view/697647721675228650",
+        "date": "2026-08-26T16:35:33.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-26T19:08:49.170Z"
+      }
+    ],
+    "history": {
+      "Steam:1086940": [
+        {
+          "date": "2026-12-26",
+          "price": 38.99
+        }
+      ],
+      "Steam:1245620": [
+        {
+          "date": "2026-12-26",
+          "price": 38.99
+        }
+      ],
+      "Steam:1091500": [
+        {
+          "date": "2026-12-26",
+          "price": 17.99
+        }
+      ],
+      "Steam:2406770": [
+        {
+          "date": "2026-12-26",
+          "price": 24.99
+        }
+      ],
+      "Steam:4530370": [
+        {
+          "date": "2026-12-26",
+          "price": 47.99
+        }
+      ],
+      "Steam:2483190": [
+        {
+          "date": "2026-12-26",
+          "price": 52.49
+        }
+      ],
+      "Steam:3768760": [
+        {
+          "date": "2026-12-26",
+          "price": 34.99
+        }
+      ],
+      "Steam:1174180": [
+        {
+          "date": "2026-12-26",
+          "price": 14.99
+        }
+      ],
+      "Steam:3321460": [
+        {
+          "date": "2026-12-26",
+          "price": 55.99
+        }
+      ],
+      "Steam:3240220": [
+        {
+          "date": "2026-12-26",
+          "price": 14.99
+        }
+      ],
+      "Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z": [
+        {
+          "date": "2026-12-26",
+          "price": 0
+        }
+      ],
+      "GOG:1948839141": [
+        {
+          "date": "2026-12-26",
+          "price": 0.49
+        }
+      ],
+      "GOG:2130069707": [
+        {
+          "date": "2026-12-26",
+          "price": 0.29
+        }
+      ],
+      "GOG:1091409855": [
+        {
+          "date": "2026-12-26",
+          "price": 1.99
+        }
+      ],
+      "GOG:1810099340": [
+        {
+          "date": "2026-12-26",
+          "price": 0.75
+        }
+      ],
+      "GOG:1254210921": [
+        {
+          "date": "2026-12-26",
+          "price": 0.49
+        }
+      ],
+      "GOG:2137859649": [
+        {
+          "date": "2026-12-26",
+          "price": 0.49
+        }
+      ],
+      "GOG:1116827902": [
+        {
+          "date": "2026-12-26",
+          "price": 1.49
+        }
+      ],
+      "GOG:1599346921": [
+        {
+          "date": "2026-12-26",
+          "price": 1.49
+        }
+      ],
+      "GOG:1922431071": [
+        {
+          "date": "2026-12-26",
+          "price": 0.99
+        }
+      ],
+      "GOG:1462182139": [
+        {
+          "date": "2026-12-26",
+          "price": 1.19
+        }
+      ],
+      "GOG:1207667163": [
+        {
+          "date": "2026-12-26",
+          "price": 0.89
+        }
+      ],
+      "GOG:1638321975": [
+        {
+          "date": "2026-12-26",
+          "price": 0.69
+        }
+      ],
+      "GOG:1321737474": [
+        {
+          "date": "2026-12-26",
+          "price": 0.69
+        }
+      ],
+      "GOG:1323998332": [
+        {
+          "date": "2026-12-26",
+          "price": 0.69
+        }
+      ],
+      "GOG:1848744423": [
+        {
+          "date": "2026-12-26",
+          "price": 1.39
+        }
+      ],
+      "GOG:1613568205": [
+        {
+          "date": "2026-12-26",
+          "price": 0.85
+        }
+      ],
+      "GOG:1249359495": [
+        {
+          "date": "2026-12-26",
+          "price": 0.69
+        }
+      ],
+      "GOG:1497661846": [
+        {
+          "date": "2026-12-26",
+          "price": 1.75
+        }
+      ],
+      "GOG:1877761297": [
+        {
+          "date": "2026-12-26",
+          "price": 0.69
+        }
+      ],
+      "GOG:1115004086": [
+        {
+          "date": "2026-12-26",
+          "price": 1.05
+        }
+      ],
+      "GOG:1170675521": [
+        {
+          "date": "2026-12-26",
+          "price": 0.79
+        }
+      ],
+      "GOG:1153735119": [
+        {
+          "date": "2026-12-26",
+          "price": 0.69
+        }
+      ],
+      "GOG:1464526060": [
+        {
+          "date": "2026-12-26",
+          "price": 1.99
+        }
+      ],
+      "GOG:1084856569": [
+        {
+          "date": "2026-12-26",
+          "price": 1.19
+        }
+      ],
+      "GOG:1765360308": [
+        {
+          "date": "2026-12-26",
+          "price": 1.35
+        }
+      ],
+      "GOG:1295082534": [
+        {
+          "date": "2026-12-26",
+          "price": 1.79
+        }
+      ],
+      "GOG:1207658958": [
+        {
+          "date": "2026-12-26",
+          "price": 0.79
+        }
+      ],
+      "GOG:1294416884": [
+        {
+          "date": "2026-12-26",
+          "price": 0.89
+        }
+      ],
+      "GOG:1293657067": [
+        {
+          "date": "2026-12-26",
+          "price": 0.89
+        }
+      ],
+      "GOG:2078420771": [
+        {
+          "date": "2026-12-26",
+          "price": 0.79
+        }
+      ],
+      "GOG:1520361304": [
+        {
+          "date": "2026-12-26",
+          "price": 1.35
+        }
+      ],
+      "GOG:1207661333": [
+        {
+          "date": "2026-12-26",
+          "price": 0.99
+        }
+      ],
+      "GOG:1442910587": [
+        {
+          "date": "2026-12-26",
+          "price": 0.99
+        }
+      ],
+      "GOG:1207666213": [
+        {
+          "date": "2026-12-26",
+          "price": 0.99
+        }
+      ],
+      "GOG:1268895261": [
+        {
+          "date": "2026-12-26",
+          "price": 1.49
+        }
+      ],
+      "GOG:1207659150": [
+        {
+          "date": "2026-12-26",
+          "price": 0.99
+        }
+      ],
+      "GOG:1901367087": [
+        {
+          "date": "2026-12-26",
+          "price": 3.99
+        }
+      ],
+      "GOG:1795196666": [
+        {
+          "date": "2026-12-26",
+          "price": 0.99
+        }
+      ],
+      "GOG:1816205133": [
+        {
+          "date": "2026-12-26",
+          "price": 2.99
+        }
+      ],
+      "GOG:1153685570": [
+        {
+          "date": "2026-12-26",
+          "price": 3.49
+        }
+      ]
+    },
+    "alerts": {},
+    "updated": "2026-12-26T19:08:49.170Z",
+    "config": {
+      "country": "NL",
+      "notifications": {
+        "freeGames": true,
+        "priceAlerts": true,
+        "releaseAlerts": true,
+        "gameNews": true
+      },
+      "watchlist": [],
+      "newsApps": [
+        {
+          "appid": "381210",
+          "name": "Dead by Daylight"
+        },
+        {
+          "appid": "1401590",
+          "name": "Disney Dreamlight Valley"
+        },
+        {
+          "appid": "2694490",
+          "name": "Path of Exile 2"
+        },
+        {
+          "appid": "2707930",
+          "name": "Palia"
+        },
+        {
+          "appid": "739630",
+          "name": "Phasmophobia"
+        }
+      ]
+    }
+  }
 }
