@@ -1,4 +1,4 @@
-name: Update DBD codes
+name: Update Gaming Rewards
 on:
   schedule:
     - cron: '17 * * * *'
@@ -9,6 +9,7 @@ on:
       - 'scripts/**'
       - '.github/workflows/update.yml'
       - 'data/seed.json'
+      - 'data/ddv-seed.json'
 concurrency:
   group: dbd-rss
   cancel-in-progress: false
@@ -27,29 +28,35 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Fetch active codes
+      - name: Initialize new games without overwriting history
+        run: node scripts/tracker.mjs init
+      - name: Fetch Dead by Daylight codes
         id: collect
         continue-on-error: true
         run: node scripts/update.mjs collect
+      - name: Fetch Dreamlight Valley codes
+        id: ddv_collect
+        continue-on-error: true
+        run: node scripts/ddv.mjs collect
       - name: Save discovered codes before notifying
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/state.json
+          git add data/state.json data/ddv-state.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Track new DBD codes'
+            git commit -m 'Track new game codes'
             git push
           fi
-      - name: Send pending Discord notifications
+      - name: Send both games to one Discord webhook
         id: notify
         continue-on-error: true
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scripts/update.mjs notify
+        run: node scripts/tracker.mjs notify
       - name: Save notification acknowledgements
-        if: always() && steps.notify.outcome != 'skipped'
+        if: always() && (steps.notify.outcome == 'success' || steps.notify.outcome == 'failure')
         run: |
-          git add data/state.json
+          git add data/state.json data/ddv-state.json
           if ! git diff --cached --quiet; then
             git commit -m 'Mark delivered Discord notifications'
             git push
@@ -58,18 +65,28 @@ jobs:
         id: pages
         if: vars.ENABLE_PAGES != 'false'
         uses: actions/configure-pages@v5
-      - name: Build RSS and Pages
+      - name: Build DBD RSS and page
         if: vars.ENABLE_PAGES != 'false'
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: node scripts/update.mjs build
+      - name: Build Dreamlight Valley RSS and page
+        if: vars.ENABLE_PAGES != 'false'
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/ddv.mjs build
+      - name: Build unified dashboard and combined RSS
+        if: vars.ENABLE_PAGES != 'false'
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/tracker.mjs build
       - name: Upload Pages artifact
         if: vars.ENABLE_PAGES != 'false'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
       - name: Report partial failure
-        if: always() && (steps.collect.outcome == 'failure' || steps.notify.outcome == 'failure')
+        if: always() && (steps.collect.outcome == 'failure' || steps.ddv_collect.outcome == 'failure' || steps.notify.outcome == 'failure')
         run: echo '::warning::One or more sources or Discord failed. Saved codes are retained; pending notifications retry next run.'
   deploy:
     if: vars.ENABLE_PAGES != 'false' && needs.update.outputs.build == 'success'
@@ -79,6 +96,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Publish RSS feed
+      - name: Publish all RSS feeds
         id: deployment
         uses: actions/deploy-pages@v4
