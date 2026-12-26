@@ -124,7 +124,7 @@
         }
       ],
       "available": true,
-      "notified": false
+      "notified": true
     }
   ],
   "reminders": {},
