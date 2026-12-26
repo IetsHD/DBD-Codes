@@ -3,9 +3,14 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-26T19:08:47.324Z",
-      "lastSuccess": "2026-12-26T19:08:47.324Z",
+      "checked": "2026-12-26T19:22:45.139Z",
+      "lastSuccess": "2026-12-26T19:22:45.139Z",
       "sources": [
+        {
+          "name": "UrGameTips",
+          "ok": true,
+          "detail": "48 codes"
+        },
         {
           "name": "HowToVideoGame",
           "ok": true,
@@ -20,18 +25,13 @@
           "name": "TimeSaver",
           "ok": true,
           "detail": "48 codes"
-        },
-        {
-          "name": "UrGameTips",
-          "ok": true,
-          "detail": "48 codes"
         }
       ]
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-26T19:08:48.034Z",
-      "lastSuccess": "2026-12-26T19:08:48.034Z",
+      "checked": "2026-12-26T19:22:45.418Z",
+      "lastSuccess": "2026-12-26T19:22:45.418Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -52,30 +52,30 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-26T19:08:48.606Z",
-      "lastSuccess": "2026-12-26T19:08:48.606Z",
+      "checked": "2026-12-26T19:22:46.769Z",
+      "lastSuccess": "2026-12-26T19:22:46.769Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-26T19:08:01.815Z",
+      "sourceScan": "2026-12-26T19:22:02.620Z",
       "count": 2
     },
     "events-poe2": {
       "status": "ok",
-      "checked": "2026-12-26T19:08:48.947Z",
-      "lastSuccess": "2026-12-26T19:08:48.947Z",
+      "checked": "2026-12-26T19:22:46.991Z",
+      "lastSuccess": "2026-12-26T19:22:46.991Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-phasmo": {
       "status": "ok",
-      "checked": "2026-12-26T19:08:48.949Z",
-      "lastSuccess": "2026-12-26T19:08:48.949Z",
+      "checked": "2026-12-26T19:22:47.065Z",
+      "lastSuccess": "2026-12-26T19:22:47.065Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-palia": {
       "status": "ok",
-      "checked": "2026-12-26T19:08:49.169Z",
-      "lastSuccess": "2026-12-26T19:08:49.169Z",
+      "checked": "2026-12-26T19:22:47.122Z",
+      "lastSuccess": "2026-12-26T19:22:47.122Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     }
@@ -238,7 +238,7 @@
     "daily:palia-winterlights-2026-03": "2026-12-26T18:40:52.799Z",
     "center:free:Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z:2026-12-27T16:00:00.000Z": "2026-12-26T19:08:52.158Z"
   },
-  "updated": "2026-12-26T19:08:50.485Z",
+  "updated": "2026-12-26T19:22:48.093Z",
   "events": [
     {
       "id": "poe2:295712334915045369",
@@ -330,110 +330,98 @@
     "checks": {
       "Steam": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 10
-      },
-      "Epic": {
-        "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
-        "count": 2
-      },
-      "GOG": {
-        "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
-        "count": 40
       },
       "app:5460950": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5783200": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5899660": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5867140": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5707380": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5781860": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5830580": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5674030": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5335700": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "app:5795550": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 1
       },
       "news:2707930": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 8
       },
       "news:381210": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 8
       },
       "news:2694490": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 8
       },
       "news:1401590": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 8
       },
       "news:739630": {
         "status": "ok",
-        "checked": "2026-12-26T19:08:49.170Z",
-        "lastSuccess": "2026-12-26T19:08:49.170Z",
+        "checked": "2026-12-26T19:22:47.124Z",
+        "lastSuccess": "2026-12-26T19:22:47.124Z",
         "count": 8
       }
     },
@@ -518,19 +506,6 @@
           "free": false
         },
         {
-          "id": "Steam:3768760",
-          "store": "Steam",
-          "title": "007 First Light",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg?t=1796919836",
-          "link": "https://store.steampowered.com/app/3768760/",
-          "original": 69.99,
-          "price": 34.99,
-          "currency": "EUR",
-          "appid": "3768760",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
-        },
-        {
           "id": "Steam:1174180",
           "store": "Steam",
           "title": "Red Dead Redemption 2",
@@ -540,6 +515,19 @@
           "price": 14.99,
           "currency": "EUR",
           "appid": "1174180",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:3768760",
+          "store": "Steam",
+          "title": "007 First Light",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg?t=1796919836",
+          "link": "https://store.steampowered.com/app/3768760/",
+          "original": 69.99,
+          "price": 34.99,
+          "currency": "EUR",
+          "appid": "3768760",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
         },
@@ -568,518 +556,6 @@
           "appid": "3240220",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
-        }
-      ],
-      "Epic": [
-        {
-          "id": "Epic:c44e9c5a41fd409baca8acb28887ecd8:2026-12-27T16:00:00.000Z",
-          "store": "Epic",
-          "title": "Mystery Game 12 - Holiday Sale 2026",
-          "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-          "link": "https://store.epicgames.com/nl/free-games",
-          "original": null,
-          "price": 0,
-          "currency": "EUR",
-          "free": true,
-          "upcoming": true,
-          "start": "2026-12-27T16:00:00.000Z",
-          "end": "2026-12-28T16:00:00.000Z"
-        },
-        {
-          "id": "Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z",
-          "store": "Epic",
-          "title": "UNBEATABLE",
-          "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-          "link": "https://store.epicgames.com/nl/p/unbeatable-e0ea49",
-          "original": null,
-          "price": 0,
-          "currency": "EUR",
-          "free": true,
-          "upcoming": false,
-          "start": "2026-12-26T16:00:00.000Z",
-          "end": "2026-12-27T16:00:00.000Z"
-        }
-      ],
-      "GOG": [
-        {
-          "id": "GOG:1948839141",
-          "store": "GOG",
-          "title": "Apocalipsis: Wormwood Edition",
-          "image": "https://images.gog-statics.com/0a342a76ed1894f65d74ffbed39e2a8e27a72d34c80c85a2d7701a04a172a43c.png",
-          "link": "https://www.gog.com/en/game/apocalipsis_wormwood_edition",
-          "original": 9.99,
-          "price": 0.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:2130069707",
-          "store": "GOG",
-          "title": "As Long As She Forgot",
-          "image": "https://images.gog-statics.com/0969f4c9d8bc1960d8cfde6ad4618ac22cb90919e26efc37fd41ebab5afe5d15.png",
-          "link": "https://www.gog.com/en/game/as_long_as_she_forgot",
-          "original": 5.99,
-          "price": 0.29,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1091409855",
-          "store": "GOG",
-          "title": "Outward Definitive Edition",
-          "image": "https://images.gog-statics.com/7c4cd2e23abe549391b2a009eba3bc45c6096cb7c46a9d297c1054da64f2acb1.png",
-          "link": "https://www.gog.com/en/game/outward_definitive_edition",
-          "original": 39.99,
-          "price": 1.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1810099340",
-          "store": "GOG",
-          "title": "SPACE ACCIDENT",
-          "image": "https://images.gog-statics.com/12543a169e884194c7ae45725c1efd53dd54e727631793fd112af463c3f64d0b.png",
-          "link": "https://www.gog.com/en/game/space_accident",
-          "original": 14.79,
-          "price": 0.75,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1254210921",
-          "store": "GOG",
-          "title": "The Black Within",
-          "image": "https://images.gog-statics.com/262b0d8e8b804ce84f62db51e51ad336db43a54ba68f008fc03de7c90ba3683b.png",
-          "link": "https://www.gog.com/en/game/the_black_within",
-          "original": 9.99,
-          "price": 0.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:2137859649",
-          "store": "GOG",
-          "title": "The Green Light",
-          "image": "https://images.gog-statics.com/c0f4edbee6827b4b9533f63fa86562b55e206f24743015e103ea433154d9a7c3.png",
-          "link": "https://www.gog.com/en/game/the_green_light",
-          "original": 9.99,
-          "price": 0.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1116827902",
-          "store": "GOG",
-          "title": "War Hospital",
-          "image": "https://images.gog-statics.com/2eb4df3a485da22503f23f2fd888027b862be6bcb2e4efbe92f9832bb907c8cc.png",
-          "link": "https://www.gog.com/en/game/war_hospital",
-          "original": 29.99,
-          "price": 1.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1599346921",
-          "store": "GOG",
-          "title": "Warhammer: Chaosbane",
-          "image": "https://images.gog-statics.com/f131a2e5b1b6f5586bc940dbf942d2d22bcbc8cb5515444554089459249a28a6.png",
-          "link": "https://www.gog.com/en/game/warhammer_chaosbane",
-          "original": 29.99,
-          "price": 1.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1922431071",
-          "store": "GOG",
-          "title": "White Shadows",
-          "image": "https://images.gog-statics.com/b15fcd85a172f13f137ab3c46290ca2e9fe86de17c64124b82e2db3e2c344805.png",
-          "link": "https://www.gog.com/en/game/white_shadows",
-          "original": 19.99,
-          "price": 0.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1462182139",
-          "store": "GOG",
-          "title": "Euphoria: Supreme Mechanics",
-          "image": "https://images.gog-statics.com/eab19dfa2c4bb8fa0dfa0b97dbd9d0cb710884c8dfdc4c23a479d82841ed8ccf.png",
-          "link": "https://www.gog.com/en/game/euphoria_supreme_mechanics",
-          "original": 19.99,
-          "price": 1.19,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1207667163",
-          "store": "GOG",
-          "title": "The Way",
-          "image": "https://images.gog-statics.com/4f6c3d9fc73ac9cdad653ee0603d5f80dc11a9e74f12919dc238f6779e146998.png",
-          "link": "https://www.gog.com/en/game/the_way",
-          "original": 14.99,
-          "price": 0.89,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1638321975",
-          "store": "GOG",
-          "title": "Cyberpunk SFX",
-          "image": "https://images.gog-statics.com/500e5247642a9d27fc73a09db334e14461d6c0165c9af8917e8b855694bb2d94.png",
-          "link": "https://www.gog.com/en/game/cyberpunk_sfx",
-          "original": 9.99,
-          "price": 0.69,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1321737474",
-          "store": "GOG",
-          "title": "Hell Division",
-          "image": "https://images.gog-statics.com/6d18c97f714710995d79d7dd187b0342dd1c680e260a31fa075f0c4fd9466094.png",
-          "link": "https://www.gog.com/en/game/hell_division",
-          "original": 9.99,
-          "price": 0.69,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1323998332",
-          "store": "GOG",
-          "title": "Inquisitor’s Heart and Soul",
-          "image": "https://images.gog-statics.com/b23d224dd8bec299e3c18e423297c2f7a5610613db511d42306e11fc71bbbe9b.png",
-          "link": "https://www.gog.com/en/game/inquisitors_heart_and_soul",
-          "original": 9.99,
-          "price": 0.69,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1848744423",
-          "store": "GOG",
-          "title": "Mordheim: City of the Damned",
-          "image": "https://images.gog-statics.com/883e6d09daaf73b4ed7fa623273204c4af18d8a408ae31b556920cd6c0459ed0.png",
-          "link": "https://www.gog.com/en/game/mordheim_city_of_the_damned",
-          "original": 19.99,
-          "price": 1.39,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1613568205",
-          "store": "GOG",
-          "title": "Onde",
-          "image": "https://images.gog-statics.com/edb847b211fdf1c66fab2cb91267c7ef24aa0928e530477e43680fdfb86ff42c.png",
-          "link": "https://www.gog.com/en/game/onde",
-          "original": 11.99,
-          "price": 0.85,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1249359495",
-          "store": "GOG",
-          "title": "PolyClassic: Wild",
-          "image": "https://images.gog-statics.com/da3dfdd6592fb6068907abe93ce54a6382c4c0899abe074e12631d05eab02175.png",
-          "link": "https://www.gog.com/en/game/polyclassic_wild",
-          "original": 9.99,
-          "price": 0.69,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1497661846",
-          "store": "GOG",
-          "title": "Roguebook",
-          "image": "https://images.gog-statics.com/a5db61a811a0f10475f8f728071e70fca45d4bf508ec6f9bbf4e0321bfde6a00.png",
-          "link": "https://www.gog.com/en/game/roguebook",
-          "original": 24.99,
-          "price": 1.75,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1877761297",
-          "store": "GOG",
-          "title": "The Wraith of the Galaxy",
-          "image": "https://images.gog-statics.com/cc211b50d0f88e710258cc17c2229fe612f2e041da08bd340b6a4d8eeb6682e5.png",
-          "link": "https://www.gog.com/en/game/the_wraith_of_the_galaxy",
-          "original": 9.99,
-          "price": 0.69,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1115004086",
-          "store": "GOG",
-          "title": "We are the Dwarves",
-          "image": "https://images.gog-statics.com/f3fc5110844e065535913fe2e32a78076d4339cc83edaa8735837d2120602c85.png",
-          "link": "https://www.gog.com/en/game/we_are_the_dwarves",
-          "original": 14.99,
-          "price": 1.05,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1170675521",
-          "store": "GOG",
-          "title": "Alice VR",
-          "image": "https://images.gog-statics.com/19a75d19f7bef65cc300e89a11b7061e2e9f13d8bbb2376a1a88f825a6ca6a1f.png",
-          "link": "https://www.gog.com/en/game/alice_vr",
-          "original": 9.99,
-          "price": 0.79,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1153735119",
-          "store": "GOG",
-          "title": "Attentat 1942",
-          "image": "https://images.gog-statics.com/3ba6b0d6efb3fd19eb52756e15aa99c01fa5f2eeecc1c038cb2c6dea57e649f4.png",
-          "link": "https://www.gog.com/en/game/attentat_1942",
-          "original": 8.99,
-          "price": 0.69,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1464526060",
-          "store": "GOG",
-          "title": "Endzone - A World Apart",
-          "image": "https://images.gog-statics.com/c753621e4ad80f0c4a016f8a58daa39d6bd277ce1e66876b27c468bbe8c64d41.png",
-          "link": "https://www.gog.com/en/game/endzone_a_world_apart",
-          "original": 24.99,
-          "price": 1.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1084856569",
-          "store": "GOG",
-          "title": "Jet Kave Adventure",
-          "image": "https://images.gog-statics.com/32abf667d00a0b88304344e7ec35aad85a595af569ed28ec1190a97286c3e4d9.png",
-          "link": "https://www.gog.com/en/game/jet_kave_adventure",
-          "original": 14.99,
-          "price": 1.19,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1765360308",
-          "store": "GOG",
-          "title": "Orbital Bullet – The 360° Rogue-lite",
-          "image": "https://images.gog-statics.com/a9a9be996196a743591fe777c471b4c765dc07c5b3c34ee5352b10d4113c2018.png",
-          "link": "https://www.gog.com/en/game/orbital_bullet_the_360_roguelite",
-          "original": 16.99,
-          "price": 1.35,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1295082534",
-          "store": "GOG",
-          "title": "The Tarnishing of Juxtia",
-          "image": "https://images.gog-statics.com/91ecc7fafb05fabdd1f11dbb119985193cd31957e5efba672a1c45bb4382dccc.png",
-          "link": "https://www.gog.com/en/game/the_tarnishing_of_juxtia",
-          "original": 22.69,
-          "price": 1.79,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1207658958",
-          "store": "GOG",
-          "title": "Atlantis 3: The New World",
-          "image": "https://images.gog-statics.com/0077048ad2213a74fe61f19e94621be5e409365951483c1fe60e71110002c596.png",
-          "link": "https://www.gog.com/en/game/atlantis_3_the_new_world",
-          "original": 9.09,
-          "price": 0.79,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1294416884",
-          "store": "GOG",
-          "title": "Atlantis Evolution",
-          "image": "https://images.gog-statics.com/82880d053bec582c86e51c33fbb8d6954b0af5b102061dc2e886b060576461af.png",
-          "link": "https://www.gog.com/en/game/atlantis_evolution",
-          "original": 9.99,
-          "price": 0.89,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1293657067",
-          "store": "GOG",
-          "title": "Cybernetic Fault",
-          "image": "https://images.gog-statics.com/73c4c5270ff04dd934b965331036238a6b0aa0e52649a96f423fff4ed75da60f.png",
-          "link": "https://www.gog.com/en/game/cybernetic_fault",
-          "original": 9.79,
-          "price": 0.89,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:2078420771",
-          "store": "GOG",
-          "title": "DISTRAINT 2",
-          "image": "https://images.gog-statics.com/41575f066ec29658ff1fb2517adad8af83eb9975f142cea2d8d3ec5b0171ed7e.png",
-          "link": "https://www.gog.com/en/game/distraint_2",
-          "original": 8.79,
-          "price": 0.79,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1520361304",
-          "store": "GOG",
-          "title": "Tower Hunter: Erza's Trial",
-          "image": "https://images.gog-statics.com/2039eb6c42bd533330a24a2c1064c15fefc6154472cd48b094ed8e77888c377f.png",
-          "link": "https://www.gog.com/en/game/tower_hunter_erzas_trial",
-          "original": 14.99,
-          "price": 1.35,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1207661333",
-          "store": "GOG",
-          "title": "1954 Alcatraz",
-          "image": "https://images.gog-statics.com/005222a9a49b3b47993b4e73f9b4a4c1d8306039a6ea205a437b23b2e73506d0.png",
-          "link": "https://www.gog.com/en/game/1954_alcatraz",
-          "original": 9.99,
-          "price": 0.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1442910587",
-          "store": "GOG",
-          "title": "A Fistful of Gun",
-          "image": "https://images.gog-statics.com/a46ca721f2c477e1f13353b2040a2c089da4ed052a7ffc896a022e9fa665a291.png",
-          "link": "https://www.gog.com/en/game/a_fistful_of_gun",
-          "original": 9.99,
-          "price": 0.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1207666213",
-          "store": "GOG",
-          "title": "A Golden Wake",
-          "image": "https://images.gog-statics.com/6b8617b8cd6ce994130c16175140871089fceaa15772e0951a8f9e02655fa6c2.png",
-          "link": "https://www.gog.com/en/game/a_golden_wake",
-          "original": 9.99,
-          "price": 0.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1268895261",
-          "store": "GOG",
-          "title": "A Juggler's Tale",
-          "image": "https://images.gog-statics.com/687c5fd448042d89676a4e79eefc24aab3a6df64052a221dec2d57ab14ad1034.png",
-          "link": "https://www.gog.com/en/game/a_jugglers_tale",
-          "original": 14.99,
-          "price": 1.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1207659150",
-          "store": "GOG",
-          "title": "A New Beginning: Final Cut",
-          "image": "https://images.gog-statics.com/89b5917e554aa64633003fe9da2f8f9425a2cfdc9cb4972a61b4ee57ed09a8ed.png",
-          "link": "https://www.gog.com/en/game/a_new_beginning",
-          "original": 9.99,
-          "price": 0.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1901367087",
-          "store": "GOG",
-          "title": "A Plague Tale: Innocence",
-          "image": "https://images.gog-statics.com/3987d42ccbd6c61f8a4881f3f48e40913f75e0254ed794653f6b8972d964b6dc.png",
-          "link": "https://www.gog.com/en/game/a_plague_tale_innocence",
-          "original": 39.99,
-          "price": 3.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1795196666",
-          "store": "GOG",
-          "title": "About a Boy",
-          "image": "https://images.gog-statics.com/6292a3b6ce1fa0825b7dcb278d7c2c5ce19de454e448f7a3964c669bb7f23514.png",
-          "link": "https://www.gog.com/en/game/about_a_boy",
-          "original": 9.99,
-          "price": 0.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1816205133",
-          "store": "GOG",
-          "title": "Absolver",
-          "image": "https://images.gog-statics.com/bf84cd495169f05f9e4fbea1536fbdeb3c8b77fdfacda4d10a09a027daca4886.png",
-          "link": "https://www.gog.com/en/game/absolver",
-          "original": 29.99,
-          "price": 2.99,
-          "currency": "EUR",
-          "free": false,
-          "end": null
-        },
-        {
-          "id": "GOG:1153685570",
-          "store": "GOG",
-          "title": "Ad Infinitum",
-          "image": "https://images.gog-statics.com/0fc8c5c8544d920a07326f23d58157d0ab52f3cd0523f63a6c802342e0170156.png",
-          "link": "https://www.gog.com/en/game/ad_infinitum",
-          "original": 34.99,
-          "price": 3.49,
-          "currency": "EUR",
-          "free": false,
-          "end": null
         }
       ]
     },
@@ -1251,7 +727,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5460950": {
         "appid": "5460950",
@@ -1264,7 +740,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5674030": {
         "appid": "5674030",
@@ -1277,7 +753,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5707380": {
         "appid": "5707380",
@@ -1290,7 +766,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5781860": {
         "appid": "5781860",
@@ -1303,7 +779,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5783200": {
         "appid": "5783200",
@@ -1316,7 +792,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5795550": {
         "appid": "5795550",
@@ -1329,7 +805,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5830580": {
         "appid": "5830580",
@@ -1342,7 +818,7 @@
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5867140": {
         "appid": "5867140",
@@ -1355,7 +831,7 @@
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       },
       "5899660": {
         "appid": "5899660",
@@ -1368,7 +844,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-26T19:08:49.170Z"
+        "checked": "2026-12-26T19:22:47.124Z"
       }
     },
     "news": [
@@ -1873,256 +1349,10 @@
           "date": "2026-12-26",
           "price": 14.99
         }
-      ],
-      "Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z": [
-        {
-          "date": "2026-12-26",
-          "price": 0
-        }
-      ],
-      "GOG:1948839141": [
-        {
-          "date": "2026-12-26",
-          "price": 0.49
-        }
-      ],
-      "GOG:2130069707": [
-        {
-          "date": "2026-12-26",
-          "price": 0.29
-        }
-      ],
-      "GOG:1091409855": [
-        {
-          "date": "2026-12-26",
-          "price": 1.99
-        }
-      ],
-      "GOG:1810099340": [
-        {
-          "date": "2026-12-26",
-          "price": 0.75
-        }
-      ],
-      "GOG:1254210921": [
-        {
-          "date": "2026-12-26",
-          "price": 0.49
-        }
-      ],
-      "GOG:2137859649": [
-        {
-          "date": "2026-12-26",
-          "price": 0.49
-        }
-      ],
-      "GOG:1116827902": [
-        {
-          "date": "2026-12-26",
-          "price": 1.49
-        }
-      ],
-      "GOG:1599346921": [
-        {
-          "date": "2026-12-26",
-          "price": 1.49
-        }
-      ],
-      "GOG:1922431071": [
-        {
-          "date": "2026-12-26",
-          "price": 0.99
-        }
-      ],
-      "GOG:1462182139": [
-        {
-          "date": "2026-12-26",
-          "price": 1.19
-        }
-      ],
-      "GOG:1207667163": [
-        {
-          "date": "2026-12-26",
-          "price": 0.89
-        }
-      ],
-      "GOG:1638321975": [
-        {
-          "date": "2026-12-26",
-          "price": 0.69
-        }
-      ],
-      "GOG:1321737474": [
-        {
-          "date": "2026-12-26",
-          "price": 0.69
-        }
-      ],
-      "GOG:1323998332": [
-        {
-          "date": "2026-12-26",
-          "price": 0.69
-        }
-      ],
-      "GOG:1848744423": [
-        {
-          "date": "2026-12-26",
-          "price": 1.39
-        }
-      ],
-      "GOG:1613568205": [
-        {
-          "date": "2026-12-26",
-          "price": 0.85
-        }
-      ],
-      "GOG:1249359495": [
-        {
-          "date": "2026-12-26",
-          "price": 0.69
-        }
-      ],
-      "GOG:1497661846": [
-        {
-          "date": "2026-12-26",
-          "price": 1.75
-        }
-      ],
-      "GOG:1877761297": [
-        {
-          "date": "2026-12-26",
-          "price": 0.69
-        }
-      ],
-      "GOG:1115004086": [
-        {
-          "date": "2026-12-26",
-          "price": 1.05
-        }
-      ],
-      "GOG:1170675521": [
-        {
-          "date": "2026-12-26",
-          "price": 0.79
-        }
-      ],
-      "GOG:1153735119": [
-        {
-          "date": "2026-12-26",
-          "price": 0.69
-        }
-      ],
-      "GOG:1464526060": [
-        {
-          "date": "2026-12-26",
-          "price": 1.99
-        }
-      ],
-      "GOG:1084856569": [
-        {
-          "date": "2026-12-26",
-          "price": 1.19
-        }
-      ],
-      "GOG:1765360308": [
-        {
-          "date": "2026-12-26",
-          "price": 1.35
-        }
-      ],
-      "GOG:1295082534": [
-        {
-          "date": "2026-12-26",
-          "price": 1.79
-        }
-      ],
-      "GOG:1207658958": [
-        {
-          "date": "2026-12-26",
-          "price": 0.79
-        }
-      ],
-      "GOG:1294416884": [
-        {
-          "date": "2026-12-26",
-          "price": 0.89
-        }
-      ],
-      "GOG:1293657067": [
-        {
-          "date": "2026-12-26",
-          "price": 0.89
-        }
-      ],
-      "GOG:2078420771": [
-        {
-          "date": "2026-12-26",
-          "price": 0.79
-        }
-      ],
-      "GOG:1520361304": [
-        {
-          "date": "2026-12-26",
-          "price": 1.35
-        }
-      ],
-      "GOG:1207661333": [
-        {
-          "date": "2026-12-26",
-          "price": 0.99
-        }
-      ],
-      "GOG:1442910587": [
-        {
-          "date": "2026-12-26",
-          "price": 0.99
-        }
-      ],
-      "GOG:1207666213": [
-        {
-          "date": "2026-12-26",
-          "price": 0.99
-        }
-      ],
-      "GOG:1268895261": [
-        {
-          "date": "2026-12-26",
-          "price": 1.49
-        }
-      ],
-      "GOG:1207659150": [
-        {
-          "date": "2026-12-26",
-          "price": 0.99
-        }
-      ],
-      "GOG:1901367087": [
-        {
-          "date": "2026-12-26",
-          "price": 3.99
-        }
-      ],
-      "GOG:1795196666": [
-        {
-          "date": "2026-12-26",
-          "price": 0.99
-        }
-      ],
-      "GOG:1816205133": [
-        {
-          "date": "2026-12-26",
-          "price": 2.99
-        }
-      ],
-      "GOG:1153685570": [
-        {
-          "date": "2026-12-26",
-          "price": 3.49
-        }
       ]
     },
     "alerts": {},
-    "updated": "2026-12-26T19:08:49.170Z",
+    "updated": "2026-12-26T19:22:47.124Z",
     "config": {
       "country": "NL",
       "notifications": {
