@@ -1,0 +1,37 @@
+{
+  "name": "Gaming Command Center",
+  "repository": "",
+  "feedback": {
+    "githubIssues": true,
+    "discordUrl": ""
+  },
+  "announcements": [
+    {
+      "id": "community-v6",
+      "date": "2026-12-26",
+      "title": {"nl": "Welkom bij de Community Edition", "en": "Welcome to the Community Edition"},
+      "body": {"nl": "Kies je games, stel je startpagina samen en ontdek de communityfuncties. Je persoonlijke gegevens blijven in je eigen browser.", "en": "Choose your games, customize your homepage and explore the community features. Your personal data stays in your own browser."}
+    }
+  ],
+  "events": [],
+  "polls": [
+    {
+      "id": "favorite-game-v6",
+      "title": {"nl": "Welke gevolgde game speel jij het liefst?", "en": "Which tracked game do you enjoy most?"},
+      "options": [
+        {"id":"dbd","label":"Dead by Daylight"},
+        {"id":"ddv","label":"Disney Dreamlight Valley"},
+        {"id":"poe2","label":"Path of Exile 2"},
+        {"id":"palia","label":"Palia"},
+        {"id":"phasmo","label":"Phasmophobia"}
+      ]
+    }
+  ],
+  "changelog": [
+    {"version":"6.0","date":"2026-12-26","nl":["Community Hub, persoonlijke gamefilters en aanpasbare startpagina","Theme Studio, taalkeuze, Global Search en lokaal meldingenoverzicht","PWA, bronstatus en lokale back-ups"],"en":["Community Hub, personal game filters and customizable homepage","Theme Studio, language switcher, global search and local notification center","PWA, source health and local backups"]},
+    {"version":"5.2","date":"2026-12-26","nl":["Animaties, hover glow, confetti en toegankelijkheidsinstellingen"],"en":["Animations, hover glow, confetti and accessibility settings"]},
+    {"version":"5.1","date":"2026-12-26","nl":["Steam-only winkeltracker"],"en":["Steam-only deals tracker"]},
+    {"version":"5.0","date":"2026-12-26","nl":["Command Center met deals, releases, bibliotheek en statistieken"],"en":["Command Center with deals, releases, library and statistics"]},
+    {"version":"4.0","date":"2026-12-26","nl":["Kalender, favorieten, aftelklokken en dagelijkse login rewards"],"en":["Calendar, favorites, countdowns and daily login rewards"]}
+  ]
+}

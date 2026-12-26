@@ -41,15 +41,16 @@ function stopMotion(){
  if(transitionTimer)clearTimeout(transitionTimer);
  transitionTimer=0;
 }
+const motionEnglish=()=>document.documentElement.lang==='en';
 function syncControls(){
- const on=active(),label=preference?'Aan':'Uit';
+ const on=active(),en=motionEnglish(),label=preference?(en?'On':'Aan'):(en?'Off':'Uit');
  for(const b of document.querySelectorAll('[data-motion-toggle]')){
-  b.textContent=b.classList.contains('ui-motion-shortcut')?'✦ Animaties: '+label:'Animaties: '+label;
+  b.textContent=b.classList.contains('ui-motion-shortcut')?(en?'✦ Animations: ':'✦ Animaties: ')+label:(en?'Animations: ':'Animaties: ')+label;
   b.setAttribute('aria-pressed',String(preference));
-  b.title=preference?'Animaties uitschakelen':'Animaties inschakelen';
+  b.title=preference?(en?'Disable animations':'Animaties uitschakelen'):(en?'Enable animations':'Animaties inschakelen');
  }
  const note=document.querySelector('#ui-motion-note');
- if(note)note.textContent=reduced.matches?'Je systeem vraagt om minder beweging. Bewegende effecten blijven daarom uit.':on?'Hover, aftel- en kaartanimaties zijn actief. Je keuze wordt lokaal bewaard.':'De extra bewegingen zijn uitgeschakeld. Je keuze wordt lokaal bewaard.';
+ if(note)note.textContent=en?(reduced.matches?'Your system requests reduced motion. Animated effects remain off.':on?'Hover and card animations are active. Your choice is saved locally.':'Extra motion is disabled. Your choice is saved locally.'):reduced.matches?'Je systeem vraagt om minder beweging. Bewegende effecten blijven daarom uit.':on?'Hover, aftel- en kaartanimaties zijn actief. Je keuze wordt lokaal bewaard.':'De extra bewegingen zijn uitgeschakeld. Je keuze wordt lokaal bewaard.';
 }
 function applyPreference(){
  root.dataset.motion=active()?'on':preference&&!reduced.matches&&document.visibilityState==='hidden'?'paused':'off';
@@ -67,7 +68,7 @@ function settingsPanel(){
  if(!content||route()!=='settings'||content.querySelector('.ui-motion-panel'))return;
  const section=document.createElement('section');
  section.className='surface ui-motion-panel';
- section.innerHTML='<div class="sectiontop"><div><h3>Animaties &amp; effecten</h3><p class="muted">Schakel de achtergrondanimatie, hover glow, confetti en andere bewegende effecten in of uit.</p></div><button type="button" class="secondary ui-motion-switch" data-motion-toggle aria-pressed="false">Animaties</button></div><small class="ui-motion-note" id="ui-motion-note"></small>';
+ section.innerHTML=motionEnglish()?'<div class="sectiontop"><div><h3>Animations &amp; effects</h3><p class="muted">Enable or disable ambient animations, hover glow, confetti and other movement.</p></div><button type="button" class="secondary ui-motion-switch" data-motion-toggle aria-pressed="false">Animations</button></div><small class="ui-motion-note" id="ui-motion-note"></small>':'<div class="sectiontop"><div><h3>Animaties &amp; effecten</h3><p class="muted">Schakel de achtergrondanimatie, hover glow, confetti en andere bewegende effecten in of uit.</p></div><button type="button" class="secondary ui-motion-switch" data-motion-toggle aria-pressed="false">Animaties</button></div><small class="ui-motion-note" id="ui-motion-note"></small>';
  content.prepend(section);syncControls();
 }
 // Use an accessible final value while the purely visual number counts up.
@@ -201,3 +202,5 @@ function watchMedia(query,fn){if(query.addEventListener)query.addEventListener('
 watchMedia(reduced,()=>{applyPreference();if(active())scanAnimations(false)});
 watchMedia(fine,()=>{if(!fine.matches)stopPointer()});
 applyPreference();
+
+document.addEventListener('gaming-language-change',()=>{syncControls()});
