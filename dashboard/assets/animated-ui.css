@@ -1,0 +1,92 @@
+/* Gaming Command Center v5.2 – visual enhancements only.
+   Motion is opt-in via the local preference and respects the operating system. */
+:root{--ui-rgb:157,137,255;--ui-cyan:63,189,220;--ui-glow-strength:.13}
+body.light{--ui-glow-strength:.085}
+.ui-ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;display:none}
+.ui-ambient::before,.ui-ambient::after{content:"";position:absolute;width:clamp(280px,48vw,690px);aspect-ratio:1;border-radius:50%;opacity:.8;background:radial-gradient(circle,rgba(var(--ui-rgb),var(--ui-glow-strength)) 0%,transparent 68%)}
+.ui-ambient::before{top:-20%;right:-10%}
+.ui-ambient::after{bottom:-30%;left:10%;background:radial-gradient(circle,rgba(var(--ui-cyan),var(--ui-glow-strength)) 0%,transparent 68%)}
+.ui-cursor-glow{position:absolute;left:0;top:0;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(var(--ui-rgb),.095),transparent 68%);opacity:0;pointer-events:none;transition:opacity .25s ease;will-change:transform}
+body.light .ui-cursor-glow{background:radial-gradient(circle,rgba(var(--ui-rgb),.07),transparent 68%)}
+html[data-motion="on"] .ui-ambient{display:block}
+html[data-motion="on"] .ui-ambient::before{animation:ui-ambient-a 19s ease-in-out infinite alternate}
+html[data-motion="on"] .ui-ambient::after{animation:ui-ambient-b 24s ease-in-out infinite alternate}
+html[data-motion="on"] .ui-cursor-glow.is-visible{opacity:1}
+html[data-motion="paused"] .ui-ambient{display:none}
+@keyframes ui-ambient-a{0%{transform:translate3d(-6%,0,0) scale(.9)}100%{transform:translate3d(-28%,25%,0) scale(1.16)}}
+@keyframes ui-ambient-b{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(55%,-25%,0) scale(1.1)}}
+main{position:relative;z-index:1}
+.sidebar{z-index:6}
+#toast{z-index:50}
+.ui-motion-shortcut{font-size:12px;min-height:34px;padding:6px 9px}
+.ui-motion-shortcut[aria-pressed="true"],.ui-motion-switch[aria-pressed="true"]{border-color:rgba(var(--ui-rgb),.5);color:var(--accent)}
+.ui-motion-panel{margin-bottom:16px}
+.ui-motion-panel .sectiontop{align-items:flex-start}
+.ui-motion-panel p{max-width:65ch}
+.ui-motion-switch{flex-shrink:0}
+.ui-motion-note{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+.ui-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.stat strong .ui-counter-display{font:inherit!important;color:inherit!important;font-variant-numeric:tabular-nums}
+.ui-counter-display{display:inline}
+html[data-motion="on"] .ui-view-enter{animation:ui-view-in .32s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ui-view-in{from{opacity:.55;transform:translate3d(0,7px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+html[data-motion="on"] .ui-progress-in{transform-origin:left center;animation:ui-progress-grow .7s cubic-bezier(.2,.75,.22,1) both}
+@keyframes ui-progress-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Per-game and module accents; CSS :has is optional, the shared violet remains a fallback. */
+.gamecard:has([data-favorite="dbd"]){--ui-rgb:232,105,117}
+.gamecard:has([data-favorite="ddv"]){--ui-rgb:174,146,255}
+.gamecard:has([data-favorite="poe2"]){--ui-rgb:211,159,83}
+.gamecard:has([data-favorite="palia"]){--ui-rgb:75,211,170}
+.gamecard:has([data-favorite="phasmo"]){--ui-rgb:119,166,221}
+.module-card[href="#deals"]{--ui-rgb:86,216,160}
+.module-card[href="#releases"]{--ui-rgb:102,165,248}
+.module-card[href="#library"]{--ui-rgb:231,124,186}
+.module-card[href="#achievements"]{--ui-rgb:247,191,85}
+.module-card[href="#stats"]{--ui-rgb:86,205,225}
+.module-card[href="#notifications"]{--ui-rgb:239,153,95}
+.market-card{--ui-rgb:100,181,238}
+.dropcard:has(.chip.palia),.codecard:has(.chip.palia){--ui-rgb:75,211,170}
+.dropcard:has(.chip.poe2){--ui-rgb:211,159,83}
+.dropcard:has(.chip.phasmo){--ui-rgb:119,166,221}
+.codecard:has(.chip.dbd),.dropcard:has(.chip.dbd){--ui-rgb:232,105,117}
+html[data-motion="on"] :is(.module-card,.gamecard,.market-card,.codecard,.dropcard,.personal-card,.achievement-card,.stat){position:relative;isolation:isolate;transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,border-color .25s ease}
+html[data-motion="on"] :is(.module-card,.gamecard,.market-card,.codecard,.dropcard,.personal-card,.achievement-card,.stat)::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;opacity:0;background:radial-gradient(230px circle at var(--ui-pointer-x,50%) var(--ui-pointer-y,30%),rgba(var(--ui-rgb),.12),transparent 72%);transition:opacity .22s ease}
+html[data-motion="on"] :is(.module-card,.gamecard,.market-card,.codecard,.dropcard,.personal-card,.achievement-card,.stat):focus-within{border-color:rgba(var(--ui-rgb),.6)}
+html[data-motion="on"] .gamecard img,html[data-motion="on"] .market-card .cc-cover,html[data-motion="on"] .personal-card .cc-cover{transition:transform .42s cubic-bezier(.2,.8,.2,1)}
+.gamecard .info,.market-info,.personal-info{position:relative;z-index:1;background:var(--panel)}
+html[data-motion="on"] .module-icon,html[data-motion="on"] .module-arrow,html[data-motion="on"] .favorite{transition:transform .22s ease,background-color .22s ease,color .22s ease}
+html[data-motion="on"] :is(.primary,.secondary,.linkbutton,.calday,.sidebar nav a){transition:background-color .17s ease,border-color .17s ease,color .17s ease,box-shadow .17s ease,transform .15s ease}
+html[data-motion="on"] :is(.primary,.secondary,.linkbutton):active{transform:translateY(1px)}
+html[data-motion="on"] .refresh:not(.warning)::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);vertical-align:1px;animation:ui-status-pulse 2.4s ease-out infinite}
+@keyframes ui-status-pulse{0%,100%{box-shadow:0 0 0 0 rgba(99,219,170,.26)}55%{box-shadow:0 0 0 6px rgba(99,219,170,0)}}
+@media (hover:hover) and (pointer:fine){
+ html[data-motion="on"] :is(.module-card,.gamecard,.market-card,.codecard,.dropcard,.stat):hover{transform:translate3d(0,-3px,0);border-color:rgba(var(--ui-rgb),.60);box-shadow:0 10px 24px rgba(var(--ui-rgb),.13),var(--shadow)}
+ html[data-motion="on"] :is(.personal-card,.achievement-card):hover{border-color:rgba(var(--ui-rgb),.55);box-shadow:0 6px 20px rgba(var(--ui-rgb),.09)}
+ html[data-motion="on"] .ui-pointer-active::after{opacity:1}
+ html[data-motion="on"] .gamecard:hover img,html[data-motion="on"] .market-card:hover .cc-cover,html[data-motion="on"] .personal-card:hover .cc-cover{transform:scale(1.055)}
+ html[data-motion="on"] .module-card:hover .module-icon{transform:translateY(-2px) rotate(-5deg) scale(1.07)}
+ html[data-motion="on"] .module-card:hover .module-arrow{transform:translateX(3px);color:var(--accent)}
+ html[data-motion="on"] .favorite:hover{transform:scale(1.12);color:var(--amber)}
+ html[data-motion="on"] :is(.primary,.secondary,.linkbutton):hover{border-color:rgba(var(--ui-rgb),.55);box-shadow:0 3px 12px rgba(var(--ui-rgb),.12)}
+ html[data-motion="on"] .calday:hover{box-shadow:inset 0 0 14px rgba(var(--ui-rgb),.13);transform:translateY(-1px)}
+ html[data-motion="on"] .sidebar nav a:hover span{color:var(--accent)}
+}
+.ui-burst{position:fixed;z-index:60;width:0;height:0;pointer-events:none;overflow:visible}
+.ui-burst i{display:block;position:absolute;left:-3px;top:-3px;width:7px;height:10px;border-radius:2px;background:var(--particle);animation:ui-confetti .72s cubic-bezier(.17,.7,.3,1) both;transform-origin:center}
+.ui-burst .ui-burst-star{font-style:normal;position:absolute;left:-14px;top:-15px;color:#ffd675;font-size:30px;font-weight:800;line-height:1;text-shadow:0 0 12px #ffc74d55;animation:ui-favorite-pop .65s cubic-bezier(.15,.8,.25,1) both}
+@keyframes ui-confetti{0%{opacity:1;transform:translate3d(0,0,0) rotate(0) scale(.65)}65%{opacity:1}100%{opacity:0;transform:translate3d(var(--dx),var(--dy),0) rotate(var(--spin)) scale(.7)}}
+@keyframes ui-favorite-pop{0%{opacity:0;transform:scale(.3) rotate(-30deg)}30%{opacity:1;transform:translateY(-8px) scale(1.2) rotate(7deg)}100%{opacity:0;transform:translateY(-32px) scale(.75) rotate(15deg)}}
+html[data-motion="off"]{scroll-behavior:auto}
+html[data-motion="off"] .module-card:hover{transform:none}
+html[data-motion="off"] .module-card{transition:none}
+html[data-motion="off"] .ui-burst,html[data-motion="paused"] .ui-burst{display:none}
+html[data-motion="off"] :is(.ui-progress-in,.ui-view-enter),html[data-motion="paused"] :is(.ui-progress-in,.ui-view-enter){animation:none!important;transform:none!important;opacity:1!important}
+@media(max-width:740px){.ui-motion-shortcut{display:none}.ui-motion-panel .sectiontop{flex-wrap:wrap}.ui-ambient::before{right:-35%;top:0}.ui-ambient::after{left:-15%;bottom:-10%}.ui-cursor-glow{display:none}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ .ui-ambient,.ui-burst{display:none!important}
+ .ui-progress-in,.ui-view-enter,.refresh::before{animation:none!important;transform:none!important;opacity:1!important}
+ #content :is(.module-card,.gamecard,.market-card,.codecard,.dropcard,.personal-card,.achievement-card,.stat),#content :is(.module-icon,.module-arrow,.favorite,.cc-cover,.gamecard img,.primary,.secondary,.linkbutton,.calday){transition:none!important;animation:none!important}
+ #content .module-card:hover{transform:none!important}
+}
