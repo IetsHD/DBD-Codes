@@ -45,9 +45,9 @@ const motionEnglish=()=>document.documentElement.lang==='en';
 function syncControls(){
  const on=active(),en=motionEnglish(),label=preference?(en?'On':'Aan'):(en?'Off':'Uit');
  for(const b of document.querySelectorAll('[data-motion-toggle]')){
-  b.textContent=b.classList.contains('ui-motion-shortcut')?(en?'✦ Animations: ':'✦ Animaties: ')+label:(en?'Animations: ':'Animaties: ')+label;
+  const labelEl=b.querySelector('[data-aurora-motion-label]');if(labelEl)labelEl.textContent=(en?'Animations: ':'Animaties: ')+label;else b.textContent=(en?'Animations: ':'Animaties: ')+label;
   b.setAttribute('aria-pressed',String(preference));
-  b.title=preference?(en?'Disable animations':'Animaties uitschakelen'):(en?'Enable animations':'Animaties inschakelen');
+  const tip=preference?(en?'Disable animations':'Animaties uitschakelen'):(en?'Enable animations':'Animaties inschakelen');b.setAttribute('aria-label',tip);b.setAttribute('data-aurora-tip',tip);
  }
  const note=document.querySelector('#ui-motion-note');
  if(note)note.textContent=en?(reduced.matches?'Your system requests reduced motion. Animated effects remain off.':on?'Hover and card animations are active. Your choice is saved locally.':'Extra motion is disabled. Your choice is saved locally.'):reduced.matches?'Je systeem vraagt om minder beweging. Bewegende effecten blijven daarom uit.':on?'Hover, aftel- en kaartanimaties zijn actief. Je keuze wordt lokaal bewaard.':'De extra bewegingen zijn uitgeschakeld. Je keuze wordt lokaal bewaard.';
