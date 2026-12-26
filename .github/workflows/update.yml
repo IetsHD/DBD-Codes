@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/**'
+      - 'dashboard/**'
       - '.github/workflows/update.yml'
       - 'data/seed.json'
       - 'data/ddv-seed.json'
@@ -20,7 +21,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     outputs:
       build: ${{ steps.pages.outcome }}
     steps:
@@ -30,33 +31,29 @@ jobs:
           node-version: '22'
       - name: Initialize new games without overwriting history
         run: node scripts/tracker.mjs init
-      - name: Fetch Dead by Daylight codes
+      - name: Fetch game codes and Twitch Drops
         id: collect
         continue-on-error: true
-        run: node scripts/update.mjs collect
-      - name: Fetch Dreamlight Valley codes
-        id: ddv_collect
-        continue-on-error: true
-        run: node scripts/ddv.mjs collect
+        run: node scripts/rewards-v2.mjs collect
       - name: Save discovered codes before notifying
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/state.json data/ddv-state.json
+          git add data/state.json data/ddv-state.json data/rewards-v2-state.json
           if ! git diff --cached --quiet; then
             git commit -m 'Track new game codes'
             git push
           fi
-      - name: Send both games to one Discord webhook
+      - name: Send rewards and expiry reminders to Discord
         id: notify
         continue-on-error: true
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scripts/tracker.mjs notify
+        run: node scripts/rewards-v2.mjs notify
       - name: Save notification acknowledgements
         if: always() && (steps.notify.outcome == 'success' || steps.notify.outcome == 'failure')
         run: |
-          git add data/state.json data/ddv-state.json
+          git add data/state.json data/ddv-state.json data/rewards-v2-state.json
           if ! git diff --cached --quiet; then
             git commit -m 'Mark delivered Discord notifications'
             git push
@@ -80,13 +77,18 @@ jobs:
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: node scripts/tracker.mjs build
+      - name: Build Gaming Rewards Dashboard v2
+        if: vars.ENABLE_PAGES != 'false'
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/rewards-v2.mjs build
       - name: Upload Pages artifact
         if: vars.ENABLE_PAGES != 'false'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
       - name: Report partial failure
-        if: always() && (steps.collect.outcome == 'failure' || steps.ddv_collect.outcome == 'failure' || steps.notify.outcome == 'failure')
+        if: always() && (steps.collect.outcome == 'failure' || steps.notify.outcome == 'failure')
         run: echo '::warning::One or more sources or Discord failed. Saved codes are retained; pending notifications retry next run.'
   deploy:
     if: vars.ENABLE_PAGES != 'false' && needs.update.outputs.build == 'success'
