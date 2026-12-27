@@ -1,6 +1,6 @@
 // Scope-specific caches: never delete another GitHub Pages project's cache.
-const scope=self.registration.scope,prefix='gcc-community-'+encodeURIComponent(scope)+'-',cacheName=prefix+'v7.1';
-const shell=['./','./index.html','./assets/dashboard.css?v=5','./assets/dashboard.js?v=7.1','./assets/animated-ui.css?v=5.2','./assets/animated-ui.js?v=7.0','./assets/community-v6.css?v=6.1','./assets/aurora.css?v=7.0','./assets/intelligence.css?v=7.1','./manifest.webmanifest','./assets/gcc-icon-192.png','./assets/gcc-icon-512.png','./assets/dbd.jpg','./assets/ddv.jpg','./assets/poe2.jpg','./assets/palia.jpg','./assets/phasmo.jpg'];
+const scope=self.registration.scope,prefix='gcc-community-'+encodeURIComponent(scope)+'-',cacheName=prefix+'v7.2';
+const shell=['./','./index.html','./assets/dashboard.css?v=5','./assets/dashboard.js?v=7.2','./assets/animated-ui.css?v=5.2','./assets/animated-ui.js?v=7.0','./assets/community-v6.css?v=6.1','./assets/aurora.css?v=7.2','./assets/intelligence.css?v=7.1','./manifest.webmanifest','./assets/gcc-icon-192.png','./assets/gcc-icon-512.png','./assets/dbd.jpg','./assets/ddv.jpg','./assets/poe2.jpg','./assets/palia.jpg','./assets/phasmo.jpg','./assets/7dtd.jpg'];
 const shellURLs=new Set(shell.map(p=>new URL(p,scope).href));
 const dataURLs=new Set(['dashboard-data.json','community-data.json'].map(p=>new URL(p,scope).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(cacheName);await cache.addAll(shell);await Promise.allSettled([...dataURLs].map(async url=>{const r=await fetch(url);if(eligible(r))await cache.put(url,r.clone())}));await self.skipWaiting()})()));

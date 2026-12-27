@@ -7,7 +7,8 @@ export const games=originalGames.map(g=>({...g,color:g.id==='dbd'?0xd7585c:0x9b8
 games.push(
  {id:'poe2',name:'Path of Exile 2',short:'PoE2',color:0xc79552,box:'',slug:'path-of-exile-2',feed:'poe2/rss.xml',help:'https://pathofexile2.com/',link:'https://www.pathofexile.com/my-account/connections'},
  {id:'palia',name:'Palia',short:'Palia',color:0x42c8a9,box:'982017546',slug:'palia',feed:'palia/rss.xml',help:'https://palia.com/news',link:'https://accounts.palia.com/'},
- {id:'phasmo',name:'Phasmophobia',short:'Phasmo',color:0x80a8ce,box:'',slug:'phasmophobia',feed:'phasmo/rss.xml',help:'https://www.kineticgames.co.uk/',link:'https://www.twitch.tv/drops/campaigns'}
+ {id:'phasmo',name:'Phasmophobia',short:'Phasmo',color:0x80a8ce,box:'',slug:'phasmophobia',feed:'phasmo/rss.xml',help:'https://www.kineticgames.co.uk/',link:'https://www.twitch.tv/drops/campaigns'},
+ {id:'7dtd',name:'7 Days to Die',short:'7DTD',color:0xf0a34a,box:'',slug:'7-days-to-die',feed:'7dtd/rss.xml',help:'https://support.7daystodie.com/',link:'https://drops.thefunpimps.com/'}
 );
 
 const root=new URL('../',import.meta.url),metaPath='data/rewards-v2-state.json',load=async path=>JSON.parse(await readFile(new URL(path,root),'utf8')),save=async(path,data)=>writeFile(new URL(path,root),JSON.stringify(data,null,2)+'\n');

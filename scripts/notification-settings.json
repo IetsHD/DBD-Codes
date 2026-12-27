@@ -38,5 +38,13 @@
     "event": true,
     "reminder": true,
     "daily": true
+  },
+  "7dtd": {
+    "code": false,
+    "drop": true,
+    "reward": true,
+    "event": true,
+    "reminder": true,
+    "daily": true
   }
 }

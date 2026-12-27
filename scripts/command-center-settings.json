@@ -6,12 +6,37 @@
     "releaseAlerts": true,
     "gameNews": true
   },
-  "watchlist": [],
+  "watchlist": [
+    {
+      "appid": 251570,
+      "name": "7 Days to Die",
+      "target": null
+    }
+  ],
   "newsApps": [
-    {"appid": 381210, "name": "Dead by Daylight"},
-    {"appid": 1401590, "name": "Disney Dreamlight Valley"},
-    {"appid": 2694490, "name": "Path of Exile 2"},
-    {"appid": 2707930, "name": "Palia"},
-    {"appid": 739630, "name": "Phasmophobia"}
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight"
+    },
+    {
+      "appid": 1401590,
+      "name": "Disney Dreamlight Valley"
+    },
+    {
+      "appid": 2694490,
+      "name": "Path of Exile 2"
+    },
+    {
+      "appid": 2707930,
+      "name": "Palia"
+    },
+    {
+      "appid": 739630,
+      "name": "Phasmophobia"
+    },
+    {
+      "appid": 251570,
+      "name": "7 Days to Die"
+    }
   ]
 }

@@ -1,5 +1,5 @@
 import {readFile} from 'node:fs/promises';
-export const gameIds=['dbd','ddv','poe2','palia','phasmo'];
+export const gameIds=['dbd','ddv','poe2','palia','phasmo','7dtd'];
 export const kinds=['code','drop','reward','event','reminder','daily'];
 export const defaultPreferences=()=>Object.fromEntries(gameIds.map(id=>[id,Object.fromEntries(kinds.map(kind=>[kind,true]))]));
 export function normalizePreferences(raw){

@@ -300,3 +300,7 @@ body .sidebar .aurora-footer-control{min-height:37px}
 .aurora-code-source{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
 .aurora-date-chip{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:650;line-height:1.35;color:var(--accent);border:1px solid rgba(var(--game-rgb),.23);background:rgba(var(--game-rgb),.065);border-radius:8px;padding:4px 7px;white-space:nowrap}
 .aurora-date-chip .aurora-icon{width:13px;height:13px}
+
+/* 7 Days to Die game accent */
+[data-game="7dtd"]{--game-rgb:240,163,74;--ui-rgb:240,163,74}
+.chip[class~="7dtd"]{background:#664326;color:#ffe1b6}

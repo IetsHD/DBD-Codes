@@ -1,9 +1,11 @@
 import {parsePaliaLogin,mergeLoginSchedules} from './v4-features.mjs';
-const apps={poe2:2694490,palia:2707930,phasmo:739630};
+const apps={poe2:2694490,palia:2707930,phasmo:739630,'7dtd':251570};
 const iso=()=>new Date().toISOString();
 const steam=(game,id)=>`https://store.steampowered.com/news/app/${apps[game]}/view/${id}`;
 const record=(gameId,id,type,title,description,start,end,publishedAt,extra={})=>({id:`${gameId}:${id}`,gameId,type,title,description,start,end,publishedAt,source:steam(gameId,id),...extra});
 export const verified=[
+ record('7dtd','715672270074282079','reward','Twitch-account koppelen — 5 cosmetische rewards','Koppel je Twitch-account om Mo Power Outfit, Mo Power Hat, Pimp Hat Purple, Pimp Hat Blue en Watcher Outfit te ontvangen. Ook voor nieuwe koppelingen; geen einddatum bekend.','2026-12-09',null,'2026-12-09',{dateOnly:true,claim:'https://drops.thefunpimps.com/'}),
+ record('7dtd','classic-survivor-armor','reward','Gratis Classic Survivor Armor Set','Voeg de gratis DLC toe aan je Steam-bibliotheek. Vereist de basisgame; cosmetische armor zonder statistiekbonussen. Geen einddatum gemeld.','2025-12-18',null,'2025-12-18',{dateOnly:true,source:'https://store.steampowered.com/app/4206290/',claim:'https://store.steampowered.com/app/4206290/'}),
  record('poe2','295712334915045369','reward','Gratis Conquerors of Wraeclast Mystery Box','Open de winkel IN de game; de box verschijnt in je Microtransaction Stash. Account moet vóór 24 december 2026 zijn aangemaakt; één box per account. Geen aankoop nodig.','2026-12-24T21:10:55Z','2027-01-08T10:00:00Z','2026-12-24T21:10:55Z'),
  record('poe2','561424071056688573','reward','Refer a Friend — cosmetische beloningen','Nodig vrienden uit of gebruik hun referralcode. Nieuwe personages sinds 11 december 2026: bereik level 10 voor de helmdecoratie; verwijzers verdienen de Twilight Order Cloak bij 1, 3 of 5 vrienden. Geen einddatum gemeld.','2026-12-11',null,'2026-12-12T23:00:44Z',{dateOnly:true,claim:'https://pathofexile2.com/my-account/refer-a-friend'}),
  record('palia','395917426120720890','reward','12 Nights of Winterlights','Log elke dag in tussen 19:00 en de volgende dag 19:00 Nederlandse tijd. Ontvang onder meer Sandy Paws-cadeaus, Snowpods, wallpapers en Tailor Tickets. Gemiste dagen zijn niet in te halen.','2026-12-24T18:00:00Z','2027-01-05T18:00:00Z','2026-12-18T18:01:51Z',{claim:'https://palia.com/news/12-nights-of-winterlights-2027'}),
