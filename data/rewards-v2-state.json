@@ -3,35 +3,35 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-27T11:31:52.854Z",
-      "lastSuccess": "2026-12-27T11:31:52.855Z",
+      "checked": "2026-12-27T11:49:42.709Z",
+      "lastSuccess": "2026-12-27T11:49:42.710Z",
       "sources": [
-        {
-          "name": "HowToVideoGame",
-          "ok": true,
-          "detail": "11 codes"
-        },
-        {
-          "name": "Dexerto",
-          "ok": true,
-          "detail": "5 codes"
-        },
         {
           "name": "TimeSaver",
           "ok": true,
           "detail": "48 codes"
         },
         {
+          "name": "HowToVideoGame",
+          "ok": true,
+          "detail": "11 codes"
+        },
+        {
           "name": "UrGameTips",
           "ok": true,
           "detail": "48 codes"
+        },
+        {
+          "name": "Dexerto",
+          "ok": true,
+          "detail": "5 codes"
         }
       ]
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-27T11:31:53.106Z",
-      "lastSuccess": "2026-12-27T11:31:53.106Z",
+      "checked": "2026-12-27T11:49:43.143Z",
+      "lastSuccess": "2026-12-27T11:49:43.143Z",
       "sources": [
         {
           "name": "Dexerto",
@@ -52,30 +52,37 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-27T11:31:54.239Z",
-      "lastSuccess": "2026-12-27T11:31:54.239Z",
+      "checked": "2026-12-27T11:49:44.858Z",
+      "lastSuccess": "2026-12-27T11:49:44.858Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-27T11:31:01.775Z",
+      "sourceScan": "2026-12-27T11:49:01.648Z",
       "count": 2
     },
     "events-poe2": {
       "status": "ok",
-      "checked": "2026-12-27T11:31:54.480Z",
-      "lastSuccess": "2026-12-27T11:31:54.480Z",
+      "checked": "2026-12-27T11:49:44.992Z",
+      "lastSuccess": "2026-12-27T11:49:44.992Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-phasmo": {
       "status": "ok",
-      "checked": "2026-12-27T11:31:54.492Z",
-      "lastSuccess": "2026-12-27T11:31:54.492Z",
+      "checked": "2026-12-27T11:49:45.118Z",
+      "lastSuccess": "2026-12-27T11:49:45.118Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-palia": {
       "status": "ok",
-      "checked": "2026-12-27T11:31:54.514Z",
-      "lastSuccess": "2026-12-27T11:31:54.514Z",
+      "checked": "2026-12-27T11:49:45.141Z",
+      "lastSuccess": "2026-12-27T11:49:45.141Z",
+      "source": "Officiële Steam-aankondigingen",
+      "count": 0
+    },
+    "events-7dtd": {
+      "status": "ok",
+      "checked": "2026-12-27T11:49:45.156Z",
+      "lastSuccess": "2026-12-27T11:49:45.156Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     }
@@ -238,7 +245,7 @@
     "daily:palia-winterlights-2026-03": "2026-12-26T18:40:52.799Z",
     "center:free:Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z:2026-12-27T16:00:00.000Z": "2026-12-26T19:08:52.158Z"
   },
-  "updated": "2026-12-27T11:31:55.048Z",
+  "updated": "2026-12-27T11:49:45.732Z",
   "events": [
     {
       "id": "poe2:295712334915045369",
@@ -323,6 +330,36 @@
       "dateOnly": true,
       "first_seen": "2026-12-26T18:12:04.540Z",
       "notified": true
+    },
+    {
+      "id": "7dtd:715672270074282079",
+      "gameId": "7dtd",
+      "type": "reward",
+      "title": "Twitch-account koppelen — 5 cosmetische rewards",
+      "description": "Koppel je Twitch-account om Mo Power Outfit, Mo Power Hat, Pimp Hat Purple, Pimp Hat Blue en Watcher Outfit te ontvangen. Ook voor nieuwe koppelingen; geen einddatum bekend.",
+      "start": "2026-12-09",
+      "end": null,
+      "publishedAt": "2026-12-09",
+      "source": "https://store.steampowered.com/news/app/251570/view/715672270074282079",
+      "dateOnly": true,
+      "claim": "https://drops.thefunpimps.com/",
+      "first_seen": "2026-12-27T11:49:44.859Z",
+      "notified": false
+    },
+    {
+      "id": "7dtd:classic-survivor-armor",
+      "gameId": "7dtd",
+      "type": "reward",
+      "title": "Gratis Classic Survivor Armor Set",
+      "description": "Voeg de gratis DLC toe aan je Steam-bibliotheek. Vereist de basisgame; cosmetische armor zonder statistiekbonussen. Geen einddatum gemeld.",
+      "start": "2025-12-18",
+      "end": null,
+      "publishedAt": "2025-12-18",
+      "source": "https://store.steampowered.com/app/4206290/",
+      "dateOnly": true,
+      "claim": "https://store.steampowered.com/app/4206290/",
+      "first_seen": "2026-12-27T11:49:44.859Z",
+      "notified": false
     }
   ],
   "dailySchedules": [],
@@ -330,142 +367,115 @@
     "checks": {
       "Steam": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 10
       },
       "app:5460950": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5899660": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5867140": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5707380": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5781860": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5830580": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5335700": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5795550": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "news:2707930": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 8
       },
       "news:381210": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 8
       },
       "news:2694490": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 8
       },
       "news:1401590": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 8
       },
       "news:739630": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 8
       },
       "app:5850630": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
       },
       "app:5166720": {
         "status": "ok",
-        "checked": "2026-12-27T11:31:54.515Z",
-        "lastSuccess": "2026-12-27T11:31:54.515Z",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
         "count": 1
+      },
+      "app:251570": {
+        "status": "ok",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
+        "count": 1
+      },
+      "news:251570": {
+        "status": "ok",
+        "checked": "2026-12-27T11:49:45.158Z",
+        "lastSuccess": "2026-12-27T11:49:45.158Z",
+        "count": 8
       }
     },
     "deals": {
       "Steam": [
-        {
-          "id": "Steam:266410",
-          "store": "Steam",
-          "title": "iRacing",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
-          "link": "https://store.steampowered.com/app/266410/",
-          "original": 11.21,
-          "price": 4.48,
-          "currency": "EUR",
-          "appid": "266410",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
-        },
-        {
-          "id": "Steam:266410",
-          "store": "Steam",
-          "title": "iRacing",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
-          "link": "https://store.steampowered.com/app/266410/",
-          "original": 11.21,
-          "price": 4.48,
-          "currency": "EUR",
-          "appid": "266410",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
-        },
-        {
-          "id": "Steam:266410",
-          "store": "Steam",
-          "title": "iRacing",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
-          "link": "https://store.steampowered.com/app/266410/",
-          "original": 11.21,
-          "price": 4.48,
-          "currency": "EUR",
-          "appid": "266410",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
-        },
         {
           "id": "Steam:1086940",
           "store": "Steam",
@@ -532,6 +542,19 @@
           "free": false
         },
         {
+          "id": "Steam:1203620",
+          "store": "Steam",
+          "title": "Enshrouded",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+          "link": "https://store.steampowered.com/app/1203620/",
+          "original": 39.99,
+          "price": 31.99,
+          "currency": "EUR",
+          "appid": "1203620",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
           "id": "Steam:2001120",
           "store": "Steam",
           "title": "Split Fiction",
@@ -545,6 +568,19 @@
           "free": false
         },
         {
+          "id": "Steam:3321460",
+          "store": "Steam",
+          "title": "Crimson Desert Enhanced",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+          "link": "https://store.steampowered.com/app/3321460/",
+          "original": 69.99,
+          "price": 55.99,
+          "currency": "EUR",
+          "appid": "3321460",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
           "id": "Steam:2406770",
           "store": "Steam",
           "title": "Bodycam",
@@ -554,6 +590,19 @@
           "price": 24.99,
           "currency": "EUR",
           "appid": "2406770",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:266410",
+          "store": "Steam",
+          "title": "iRacing",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
+          "link": "https://store.steampowered.com/app/266410/",
+          "original": 11.21,
+          "price": 4.48,
+          "currency": "EUR",
+          "appid": "266410",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
         }
@@ -661,6 +710,12 @@
         "link": "https://store.steampowered.com/app/5795260/"
       },
       {
+        "appid": "5811120",
+        "title": "NEONOVA Puzzle: Yellow",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811120/68603a01924d89f94f73c6211deadc37c4c9cf8b/header.jpg?t=1798358453",
+        "link": "https://store.steampowered.com/app/5811120/"
+      },
+      {
         "appid": "5647400",
         "title": "Glitch: Living Patch",
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647400/a32399a205bd658090c126f74d84ffa37772bf52/header.jpg?t=1798358447",
@@ -707,15 +762,22 @@
         "title": "Train Trek",
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954960/e74bff6e07cd0a40fa38368ffc939c72cb49a073/header.jpg?t=1798320111",
         "link": "https://store.steampowered.com/app/4954960/"
-      },
-      {
-        "appid": "4984210",
-        "title": "ASCII Dungeon Crawl: Doorfall",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4984210/f82921b81e24ef2d134d1f1e48b45ae359e79ed5/header.jpg?t=1798317612",
-        "link": "https://store.steampowered.com/app/4984210/"
       }
     ],
     "apps": {
+      "251570": {
+        "appid": "251570",
+        "title": "7 Days to Die",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1797530681",
+        "link": "https://store.steampowered.com/app/251570/",
+        "comingSoon": false,
+        "date": "2024-07-25",
+        "dateLabel": "25 Jul, 2024",
+        "price": 24.19,
+        "original": 43.99,
+        "freeToPlay": false,
+        "checked": "2026-12-27T11:49:45.158Z"
+      },
       "5166720": {
         "appid": "5166720",
         "title": "Kofu Railway",
@@ -727,7 +789,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5335700": {
         "appid": "5335700",
@@ -740,7 +802,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5460950": {
         "appid": "5460950",
@@ -753,7 +815,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5707380": {
         "appid": "5707380",
@@ -766,7 +828,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5781860": {
         "appid": "5781860",
@@ -779,7 +841,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5795550": {
         "appid": "5795550",
@@ -792,7 +854,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5830580": {
         "appid": "5830580",
@@ -805,7 +867,7 @@
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5850630": {
         "appid": "5850630",
@@ -818,7 +880,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5867140": {
         "appid": "5867140",
@@ -831,7 +893,7 @@
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       },
       "5899660": {
         "appid": "5899660",
@@ -844,7 +906,7 @@
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-27T11:31:54.515Z"
+        "checked": "2026-12-27T11:49:45.158Z"
       }
     },
     "news": [
@@ -902,6 +964,17 @@
         "kind": "Nieuws",
         "eligible": false,
         "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:251570:553543412010189339",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "Developer Update: Creator Playtest Feedback & Next Steps",
+        "link": "https://store.steampowered.com/news/app/251570/view/553543412010189339",
+        "date": "2026-12-18T18:02:39.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
       },
       {
         "id": "steamnews:2707930:395917426120720890",
@@ -992,6 +1065,17 @@
         "firstSeen": "2026-12-26T19:08:49.170Z"
       },
       {
+        "id": "steamnews:251570:715672270074282079",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "V3.5.0 Stable",
+        "link": "https://store.steampowered.com/news/app/251570/view/715672270074282079",
+        "date": "2026-12-09T18:04:04.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
+      },
+      {
         "id": "steamnews:1401590:677391697473175620",
         "appid": "1401590",
         "game": "Disney Dreamlight Valley",
@@ -1001,6 +1085,17 @@
         "kind": "Update",
         "eligible": false,
         "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:251570:689775938650508619",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "Older Builds (Pre-V3.0): Epic Online Services Support Ends December 14",
+        "link": "https://store.steampowered.com/news/app/251570/view/689775938650508619",
+        "date": "2026-12-08T19:43:57.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
       },
       {
         "id": "steamnews:2707930:669509740326290906",
@@ -1045,6 +1140,17 @@
         "kind": "Update",
         "eligible": false,
         "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:251570:689775938650505540",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "V3.5.0 EXP - b15 update",
+        "link": "https://store.steampowered.com/news/app/251570/view/689775938650505540",
+        "date": "2026-12-02T18:00:27.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
       },
       {
         "id": "steamnews:2707930:669509105613800838",
@@ -1146,6 +1252,17 @@
         "firstSeen": "2026-12-26T19:08:49.170Z"
       },
       {
+        "id": "steamnews:251570:715669733080302882",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "Developer Update: Bandits Are Coming in Early 2027",
+        "link": "https://store.steampowered.com/news/app/251570/view/715669733080302882",
+        "date": "2026-11-17T18:00:31.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
+      },
+      {
         "id": "steamnews:739630:677389277779199642",
         "appid": "739630",
         "game": "Phasmophobia",
@@ -1190,6 +1307,28 @@
         "firstSeen": "2026-12-26T19:08:49.170Z"
       },
       {
+        "id": "steamnews:251570:690898029101717960",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "V3.4.0 Stable -b9 hotfix",
+        "link": "https://store.steampowered.com/news/app/251570/view/690898029101717960",
+        "date": "2026-10-26T17:09:14.000Z",
+        "kind": "Update",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
+      },
+      {
+        "id": "steamnews:251570:690898029101717044",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "V3.4.0 EXP",
+        "link": "https://store.steampowered.com/news/app/251570/view/690898029101717044",
+        "date": "2026-10-23T16:06:30.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
+      },
+      {
         "id": "steamnews:2707930:669505930872754819",
         "appid": "2707930",
         "game": "Palia",
@@ -1221,6 +1360,17 @@
         "kind": "Nieuws",
         "eligible": false,
         "firstSeen": "2026-12-26T19:08:49.170Z"
+      },
+      {
+        "id": "steamnews:251570:681888927386175529",
+        "appid": "251570",
+        "game": "7 Days to Die",
+        "title": "V3.3.0 Stable",
+        "link": "https://store.steampowered.com/news/app/251570/view/681888927386175529",
+        "date": "2026-10-05T17:12:28.000Z",
+        "kind": "Nieuws",
+        "eligible": false,
+        "firstSeen": "2026-12-27T11:49:45.158Z"
       },
       {
         "id": "steamnews:2707930:684138824811415128",
@@ -1370,6 +1520,10 @@
         {
           "date": "2026-12-26",
           "price": 55.99
+        },
+        {
+          "date": "2026-12-27",
+          "price": 55.99
         }
       ],
       "Steam:3240220": [
@@ -1381,6 +1535,10 @@
       "Steam:1203620": [
         {
           "date": "2026-12-26",
+          "price": 31.99
+        },
+        {
+          "date": "2026-12-27",
           "price": 31.99
         }
       ],
@@ -1433,10 +1591,16 @@
           "date": "2026-12-27",
           "price": 4.48
         }
+      ],
+      "Steam:251570": [
+        {
+          "date": "2026-12-27",
+          "price": 24.19
+        }
       ]
     },
     "alerts": {},
-    "updated": "2026-12-27T11:31:54.515Z",
+    "updated": "2026-12-27T11:49:45.158Z",
     "config": {
       "country": "NL",
       "notifications": {
@@ -1445,7 +1609,13 @@
         "releaseAlerts": true,
         "gameNews": true
       },
-      "watchlist": [],
+      "watchlist": [
+        {
+          "appid": "251570",
+          "name": "7 Days to Die",
+          "target": null
+        }
+      ],
       "newsApps": [
         {
           "appid": "381210",
@@ -1466,6 +1636,10 @@
         {
           "appid": "739630",
           "name": "Phasmophobia"
+        },
+        {
+          "appid": "251570",
+          "name": "7 Days to Die"
         }
       ]
     }
