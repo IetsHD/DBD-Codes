@@ -3,26 +3,26 @@
   "checks": {
     "dbd": {
       "status": "ok",
-      "checked": "2026-12-28T11:30:26.572Z",
-      "lastSuccess": "2026-12-28T11:30:26.572Z",
+      "checked": "2026-12-28T22:28:40.266Z",
+      "lastSuccess": "2026-12-28T22:28:40.267Z",
       "sources": [
-        {
-          "name": "HowToVideoGame",
-          "ok": true,
-          "detail": "11 codes"
-        },
         {
           "name": "Dexerto",
           "ok": true,
           "detail": "5 codes"
         },
         {
-          "name": "UrGameTips",
+          "name": "TimeSaver",
           "ok": true,
           "detail": "48 codes"
         },
         {
-          "name": "TimeSaver",
+          "name": "HowToVideoGame",
+          "ok": true,
+          "detail": "11 codes"
+        },
+        {
+          "name": "UrGameTips",
           "ok": true,
           "detail": "48 codes"
         }
@@ -30,13 +30,13 @@
     },
     "ddv": {
       "status": "partial",
-      "checked": "2026-12-28T11:30:26.878Z",
-      "lastSuccess": "2026-12-28T11:30:26.878Z",
+      "checked": "2026-12-28T22:28:40.692Z",
+      "lastSuccess": "2026-12-28T22:28:40.692Z",
       "sources": [
         {
           "name": "Dexerto",
           "ok": true,
-          "detail": "32 codes"
+          "detail": "33 codes"
         },
         {
           "name": "Valley Creator HQ",
@@ -52,37 +52,37 @@
     },
     "drops": {
       "status": "ok",
-      "checked": "2026-12-28T11:30:27.715Z",
-      "lastSuccess": "2026-12-28T11:30:27.715Z",
+      "checked": "2026-12-28T22:28:41.703Z",
+      "lastSuccess": "2026-12-28T22:28:41.703Z",
       "source": "TTV Alerts",
-      "sourceScan": "2026-12-28T11:30:01.789Z",
+      "sourceScan": "2026-12-28T22:28:01.898Z",
       "count": 2
     },
     "events-poe2": {
       "status": "ok",
-      "checked": "2026-12-28T11:30:27.995Z",
-      "lastSuccess": "2026-12-28T11:30:27.995Z",
+      "checked": "2026-12-28T22:28:42.007Z",
+      "lastSuccess": "2026-12-28T22:28:42.007Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-phasmo": {
       "status": "ok",
-      "checked": "2026-12-28T11:30:27.941Z",
-      "lastSuccess": "2026-12-28T11:30:27.941Z",
+      "checked": "2026-12-28T22:28:42.061Z",
+      "lastSuccess": "2026-12-28T22:28:42.061Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-palia": {
       "status": "ok",
-      "checked": "2026-12-28T11:30:28.049Z",
-      "lastSuccess": "2026-12-28T11:30:28.049Z",
+      "checked": "2026-12-28T22:28:41.999Z",
+      "lastSuccess": "2026-12-28T22:28:41.999Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     },
     "events-7dtd": {
       "status": "ok",
-      "checked": "2026-12-28T11:30:28.053Z",
-      "lastSuccess": "2026-12-28T11:30:28.053Z",
+      "checked": "2026-12-28T22:28:42.005Z",
+      "lastSuccess": "2026-12-28T22:28:42.005Z",
       "source": "Officiële Steam-aankondigingen",
       "count": 0
     }
@@ -246,7 +246,7 @@
     "center:free:Epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00.000Z:2026-12-27T16:00:00.000Z": "2026-12-26T19:08:52.158Z",
     "daily:palia-winterlights-2026-04": "2026-12-27T18:30:31.283Z"
   },
-  "updated": "2026-12-28T11:30:28.989Z",
+  "updated": "2026-12-28T22:28:43.236Z",
   "events": [
     {
       "id": "poe2:295712334915045369",
@@ -368,125 +368,125 @@
     "checks": {
       "Steam": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 10
       },
       "news:2707930": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 8
       },
       "news:381210": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 8
       },
       "news:2694490": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 8
       },
       "news:1401590": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 8
       },
       "news:739630": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 8
       },
       "app:251570": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
       "news:251570": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 8
       },
-      "app:2506200": {
+      "app:5626170": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5419050": {
+      "app:5733780": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5798150": {
+      "app:4661820": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5787260": {
+      "app:5806570": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:3077940": {
+      "app:5814160": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5572880": {
+      "app:5819330": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5302580": {
+      "app:5458830": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5715880": {
+      "app:5603020": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:5792500": {
+      "app:5109910": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       },
-      "app:4085280": {
+      "app:4560870": {
         "status": "ok",
-        "checked": "2026-12-28T11:30:28.055Z",
-        "lastSuccess": "2026-12-28T11:30:28.055Z",
+        "checked": "2026-12-28T22:28:42.062Z",
+        "lastSuccess": "2026-12-28T22:28:42.062Z",
         "count": 1
       }
     },
     "deals": {
       "Steam": [
         {
-          "id": "Steam:1086940",
+          "id": "Steam:2406770",
           "store": "Steam",
-          "title": "Baldur's Gate 3",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-          "link": "https://store.steampowered.com/app/1086940/",
-          "original": 59.99,
-          "price": 38.99,
+          "title": "Bodycam",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+          "link": "https://store.steampowered.com/app/2406770/",
+          "original": 33.32,
+          "price": 24.99,
           "currency": "EUR",
-          "appid": "1086940",
+          "appid": "2406770",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
         },
@@ -504,15 +504,28 @@
           "free": false
         },
         {
-          "id": "Steam:4530370",
+          "id": "Steam:1091500",
           "store": "Steam",
-          "title": "Football Manager 27",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-          "link": "https://store.steampowered.com/app/4530370/",
+          "title": "Cyberpunk 2077",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+          "link": "https://store.steampowered.com/app/1091500/",
           "original": 59.99,
-          "price": 47.99,
+          "price": 17.99,
           "currency": "EUR",
-          "appid": "4530370",
+          "appid": "1091500",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:1086940",
+          "store": "Steam",
+          "title": "Baldur's Gate 3",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+          "link": "https://store.steampowered.com/app/1086940/",
+          "original": 59.99,
+          "price": 38.99,
+          "currency": "EUR",
+          "appid": "1086940",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
         },
@@ -530,15 +543,15 @@
           "free": false
         },
         {
-          "id": "Steam:1091500",
+          "id": "Steam:4530370",
           "store": "Steam",
-          "title": "Cyberpunk 2077",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-          "link": "https://store.steampowered.com/app/1091500/",
+          "title": "Football Manager 27",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+          "link": "https://store.steampowered.com/app/4530370/",
           "original": 59.99,
-          "price": 17.99,
+          "price": 47.99,
           "currency": "EUR",
-          "appid": "1091500",
+          "appid": "4530370",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
         },
@@ -556,6 +569,32 @@
           "free": false
         },
         {
+          "id": "Steam:5335510",
+          "store": "Steam",
+          "title": "Moon Sweepers",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+          "link": "https://store.steampowered.com/app/5335510/",
+          "original": 8.99,
+          "price": 7.19,
+          "currency": "EUR",
+          "appid": "5335510",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
+          "id": "Steam:3164500",
+          "store": "Steam",
+          "title": "Schedule I",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
+          "link": "https://store.steampowered.com/app/3164500/",
+          "original": 19.5,
+          "price": 11.7,
+          "currency": "EUR",
+          "appid": "3164500",
+          "end": "2027-01-04T18:00:00.000Z",
+          "free": false
+        },
+        {
           "id": "Steam:3768760",
           "store": "Steam",
           "title": "007 First Light",
@@ -567,202 +606,163 @@
           "appid": "3768760",
           "end": "2027-01-04T18:00:00.000Z",
           "free": false
-        },
-        {
-          "id": "Steam:2406770",
-          "store": "Steam",
-          "title": "Bodycam",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-          "link": "https://store.steampowered.com/app/2406770/",
-          "original": 33.32,
-          "price": 24.99,
-          "currency": "EUR",
-          "appid": "2406770",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
-        },
-        {
-          "id": "Steam:1771300",
-          "store": "Steam",
-          "title": "Kingdom Come: Deliverance II",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1797938913",
-          "link": "https://store.steampowered.com/app/1771300/",
-          "original": 59.99,
-          "price": 17.99,
-          "currency": "EUR",
-          "appid": "1771300",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
-        },
-        {
-          "id": "Steam:1203620",
-          "store": "Steam",
-          "title": "Enshrouded",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-          "link": "https://store.steampowered.com/app/1203620/",
-          "original": 39.99,
-          "price": 31.99,
-          "currency": "EUR",
-          "appid": "1203620",
-          "end": "2027-01-04T18:00:00.000Z",
-          "free": false
         }
       ]
     },
     "upcoming": [
       {
-        "appid": "5798150",
-        "title": "Cash on the Loose",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798150/5c52bd41ba3d61233e199fe8411c7c1e154c56d3/header.jpg?t=1797858977",
-        "link": "https://store.steampowered.com/app/5798150/",
+        "appid": "5733780",
+        "title": "Lewd Manager : Great North",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/97b7ce7b35ef7251eb8187481fbac22b5e8a09a0/header.jpg?t=1798495525",
+        "link": "https://store.steampowered.com/app/5733780/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "5419050",
-        "title": "Black Brew Simulator: Prologue",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419050/211122ef82c4f053166976f37c039333b22d015d/header.jpg?t=1798390010",
-        "link": "https://store.steampowered.com/app/5419050/",
+        "appid": "4661820",
+        "title": "Memoirs",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661820/e9e4fa8b1ce7415275422f0a51290f069e9923e0/header.jpg?t=1798496436",
+        "link": "https://store.steampowered.com/app/4661820/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "2506200",
-        "title": "Kane TV: The Game",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506200/8343b785f510ebc09d1d48acd04f2de6d7e0fcb0/header.jpg?t=1798349906",
-        "link": "https://store.steampowered.com/app/2506200/",
+        "appid": "5626170",
+        "title": "SCRAPHEAD",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626170/afb20cf4067cf291df835c031e487d06c474fba1/header.jpg?t=1796612981",
+        "link": "https://store.steampowered.com/app/5626170/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "5787260",
-        "title": "Do the Dishes - Tidy Up the Restaurant",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787260/8411beba10213498ac823bdc66af28c1f493887f/header.jpg?t=1798452564",
-        "link": "https://store.steampowered.com/app/5787260/",
+        "appid": "5806570",
+        "title": "Block & Blot: The Magical Misprint",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/c710c978f0fd87af54e43ec86fcb88105065d299/header.jpg?t=1798187553",
+        "link": "https://store.steampowered.com/app/5806570/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "5715880",
-        "title": "Loot Eater",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715880/d34d19b8760ea7fb33fdde0621263bf6546e443d/header.jpg?t=1798451835",
-        "link": "https://store.steampowered.com/app/5715880/",
+        "appid": "5814160",
+        "title": "Drive Normal",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814160/d1ebeee5ab6c32041899ecbc0c251d19777690eb/header.jpg?t=1797971907",
+        "link": "https://store.steampowered.com/app/5814160/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "5792500",
-        "title": "Escalation: Storm the Fort",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/4e180ae3c8f2620f30ebd467812a43e4b44124e1/header.jpg?t=1797856511",
-        "link": "https://store.steampowered.com/app/5792500/",
+        "appid": "5458830",
+        "title": "The Story About Us (made by fans of Eternal Return)",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458830/07d1517e3bbf38055680824d3556b3b013063703/header.jpg?t=1797534045",
+        "link": "https://store.steampowered.com/app/5458830/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "5572880",
-        "title": "Feed All to a Black Hole",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572880/46dc436120a604d5a0e14dbd860c0c3d937765b1/header.jpg?t=1798455313",
-        "link": "https://store.steampowered.com/app/5572880/",
+        "appid": "5603020",
+        "title": "Carry Crew",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798093415",
+        "link": "https://store.steampowered.com/app/5603020/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "3077940",
-        "title": "Elden Brother",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077940/9fb6030160abe3bdb66c9863e634dc46749b2e50/header.jpg?t=1798327688",
-        "link": "https://store.steampowered.com/app/3077940/",
+        "appid": "5109910",
+        "title": "Nobody Told The Gnomes",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109910/65395b8f80fddcf4ef93f5130b7dc5547753f904/header.jpg?t=1798266390",
+        "link": "https://store.steampowered.com/app/5109910/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "5302580",
-        "title": "This Goes Where?! Demo",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302580/0dfe66a2eb7410c558d665c30388aed0f70a1caf/header.jpg?t=1798298576",
-        "link": "https://store.steampowered.com/app/5302580/",
+        "appid": "5819330",
+        "title": "Afterlight: Wild Paper Autobattler",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819330/c64f9658fa656b31e2dc6e73da2a39f728a4af52/header.jpg?t=1798078668",
+        "link": "https://store.steampowered.com/app/5819330/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       },
       {
-        "appid": "4085280",
-        "title": "Paw Pop Breakout",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4085280/87c243891ea5006b3696a371ef88c198df395455/header.jpg?t=1798389880",
-        "link": "https://store.steampowered.com/app/4085280/",
+        "appid": "4560870",
+        "title": "ガッチャ！サバイバー",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/ee425a8695756f9aa214d6e035928eb41d0eceba/header.jpg?t=1798409704",
+        "link": "https://store.steampowered.com/app/4560870/",
         "date": null,
         "dateLabel": "Nog geen datum opgehaald"
       }
     ],
     "recent": [
       {
-        "appid": "5679260",
-        "title": "Echoes of Liangzhou",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679260/d84d63ba8d0fc128a9f21765e9f18d64673447c9/header.jpg?t=1798453226",
-        "link": "https://store.steampowered.com/app/5679260/"
+        "appid": "5686660",
+        "title": "Is It Organic? - Market Stall Sim",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686660/cdaddc4f6f511cb5454cd72e548d9932f3181b32/header.jpg?t=1798493624",
+        "link": "https://store.steampowered.com/app/5686660/"
       },
       {
-        "appid": "5692420",
-        "title": "Do You Intend to Become a Dragon?",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692420/5aaaef8713f70c1014ed6f9d22db1aedebf568ca/header.jpg?t=1798451430",
-        "link": "https://store.steampowered.com/app/5692420/"
+        "appid": "5803840",
+        "title": "10 Billion Mosquitoes",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803840/215934f06ff817aa02d2959fa292a5f2ff6d9dd5/header.jpg?t=1798492260",
+        "link": "https://store.steampowered.com/app/5803840/"
       },
       {
-        "appid": "5659030",
-        "title": "Pay in Kind",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659030/24810ffa2f801b36ab51e036e831fc40b467191e/header.jpg?t=1798451207",
-        "link": "https://store.steampowered.com/app/5659030/"
+        "appid": "4900680",
+        "title": "CubeRPG",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900680/a0842147ba508d16bc3d659c88394039fbe769eb/header.jpg?t=1798489981",
+        "link": "https://store.steampowered.com/app/4900680/"
       },
       {
-        "appid": "4374750",
-        "title": "Bound By Fate - Cursed Soulmates",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4374750/0d9c773b43df8f4bc20999bedba1072fbe113f2b/header.jpg?t=1798450469",
-        "link": "https://store.steampowered.com/app/4374750/"
+        "appid": "5478930",
+        "title": "Mutant Farm",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/2c1f135f59a974028a80da22653c978fabf7a268/header.jpg?t=1798486098",
+        "link": "https://store.steampowered.com/app/5478930/"
       },
       {
-        "appid": "4350480",
-        "title": "Flywheel",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4350480/28b71db1b6f5555610834f8cc4ebc3946da9eb99/header.jpg?t=1798448895",
-        "link": "https://store.steampowered.com/app/4350480/"
+        "appid": "3660370",
+        "title": "Absorber 2",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/780b1cbc19951e92a1c085d1a1c920d212327125/header.jpg?t=1798485558",
+        "link": "https://store.steampowered.com/app/3660370/"
       },
       {
-        "appid": "5084690",
-        "title": "PixPipeline",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084690/9f3844056fba7692a8490da393d742736d6d8c7f/header.jpg?t=1798448676",
-        "link": "https://store.steampowered.com/app/5084690/"
+        "appid": "5409180",
+        "title": "Battlemental",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409180/a1834c73b9902988b149eef86105a697fca9d372/header.jpg?t=1798485386",
+        "link": "https://store.steampowered.com/app/5409180/"
       },
       {
-        "appid": "5783710",
-        "title": "Borrowed Glow",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783710/81e86d68ee86181a96828cf8a8ebdff9f2e5d3cd/header.jpg?t=1798448267",
-        "link": "https://store.steampowered.com/app/5783710/"
+        "appid": "5117530",
+        "title": "Look-Book-Worm!",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117530/c7d33bc9cd4b689bfaa707eb6c6e2bf518ff32b3/header.jpg?t=1798484778",
+        "link": "https://store.steampowered.com/app/5117530/"
       },
       {
-        "appid": "3954480",
-        "title": "Refund Simulator",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3954480/df4a364730a96e86ccdf9fec5ebe68bf8a8b67e1/header.jpg?t=1798445925",
-        "link": "https://store.steampowered.com/app/3954480/"
+        "appid": "5770110",
+        "title": "GameClip Lab: Video Tagging Software",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770110/a47cbbc01308c8a58a1ac4b6cc05f48eb9d9e70a/header.jpg?t=1798484414",
+        "link": "https://store.steampowered.com/app/5770110/"
       },
       {
-        "appid": "5791240",
-        "title": "La Jolla",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791240/3df778d4438650a9b2031cca9a5bd2044accaf9b/header.jpg?t=1798445006",
-        "link": "https://store.steampowered.com/app/5791240/"
+        "appid": "5766910",
+        "title": "Theatre of Steel",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766910/1be2b3c6ed981bf7a0b7274c7992ad2770774da0/header.jpg?t=1798496235",
+        "link": "https://store.steampowered.com/app/5766910/"
       },
       {
-        "appid": "5794200",
-        "title": "Horde Rider",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794200/1d01e92b785e11c5c19dde5755f2cc8241ce5370/header.jpg?t=1798444909",
-        "link": "https://store.steampowered.com/app/5794200/"
+        "appid": "5521920",
+        "title": "Sift Happens: Idle Beach Treasure",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521920/08ae301c4d14a84d05bb776c228001e2d437b4ab/header.jpg?t=1798481565",
+        "link": "https://store.steampowered.com/app/5521920/"
       },
       {
-        "appid": "5800290",
-        "title": "Astra Tactics",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800290/37dc59164a8a5502d05b56ab0c344f4ed299a69e/header.jpg?t=1798444834",
-        "link": "https://store.steampowered.com/app/5800290/"
+        "appid": "3650270",
+        "title": "Trade Up",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3650270/4a194a06848af74450a08365a7f96c1039eeea5c/header.jpg?t=1798482292",
+        "link": "https://store.steampowered.com/app/3650270/"
       },
       {
-        "appid": "5782950",
-        "title": "Backrooms: Trapped Inside",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782950/5ad90225b62af256deeb2bc3362a2750b2f0205f/header.jpg?t=1798443914",
-        "link": "https://store.steampowered.com/app/5782950/"
+        "appid": "4568480",
+        "title": "Romance of Fangs: Part 1",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568480/27510d961a0188d1b9d310b2db19a32d1b9ce77c/header.jpg?t=1798480225",
+        "link": "https://store.steampowered.com/app/4568480/"
       }
     ],
     "apps": {
@@ -777,137 +777,137 @@
         "price": 24.19,
         "original": 43.99,
         "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "checked": "2026-12-28T22:28:42.062Z"
       },
-      "2506200": {
-        "appid": "2506200",
-        "title": "Kane TV: The Game",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2506200/8343b785f510ebc09d1d48acd04f2de6d7e0fcb0/header.jpg?t=1798349906",
-        "link": "https://store.steampowered.com/app/2506200/",
+      "4560870": {
+        "appid": "4560870",
+        "title": "ガッチャ！サバイバー",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/ee425a8695756f9aa214d6e035928eb41d0eceba/header.jpg?t=1798409704",
+        "link": "https://store.steampowered.com/app/4560870/",
+        "comingSoon": true,
+        "date": "2026-12-28",
+        "dateLabel": "28 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-28T22:28:42.062Z"
+      },
+      "4661820": {
+        "appid": "4661820",
+        "title": "Memoirs",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661820/e9e4fa8b1ce7415275422f0a51290f069e9923e0/header.jpg?t=1798496436",
+        "link": "https://store.steampowered.com/app/4661820/",
+        "comingSoon": false,
+        "date": "2026-12-28",
+        "dateLabel": "28 Dec, 2026",
+        "price": 1.89,
+        "original": 1.89,
+        "freeToPlay": false,
+        "checked": "2026-12-28T22:28:42.062Z"
+      },
+      "5109910": {
+        "appid": "5109910",
+        "title": "Nobody Told The Gnomes",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109910/65395b8f80fddcf4ef93f5130b7dc5547753f904/header.jpg?t=1798266390",
+        "link": "https://store.steampowered.com/app/5109910/",
+        "comingSoon": true,
+        "date": "2026-12-28",
+        "dateLabel": "28 Dec, 2026",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-28T22:28:42.062Z"
+      },
+      "5458830": {
+        "appid": "5458830",
+        "title": "The Story About Us (made by fans of Eternal Return)",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458830/07d1517e3bbf38055680824d3556b3b013063703/header.jpg?t=1797534045",
+        "link": "https://store.steampowered.com/app/5458830/",
         "comingSoon": true,
         "date": "2026-12-28",
         "dateLabel": "28 Dec, 2026",
         "price": 0,
         "original": null,
         "freeToPlay": true,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "checked": "2026-12-28T22:28:42.062Z"
       },
-      "3077940": {
-        "appid": "3077940",
-        "title": "Elden Brother",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077940/9fb6030160abe3bdb66c9863e634dc46749b2e50/header.jpg?t=1798327688",
-        "link": "https://store.steampowered.com/app/3077940/",
-        "comingSoon": true,
-        "date": "2026-12-28",
-        "dateLabel": "28 Dec, 2026",
-        "price": 0,
-        "original": null,
-        "freeToPlay": true,
-        "checked": "2026-12-28T11:30:28.055Z"
-      },
-      "4085280": {
-        "appid": "4085280",
-        "title": "Paw Pop Breakout",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4085280/87c243891ea5006b3696a371ef88c198df395455/header.jpg?t=1798389880",
-        "link": "https://store.steampowered.com/app/4085280/",
+      "5603020": {
+        "appid": "5603020",
+        "title": "Carry Crew",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798093415",
+        "link": "https://store.steampowered.com/app/5603020/",
         "comingSoon": true,
         "date": "2026-12-28",
         "dateLabel": "28 Dec, 2026",
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "checked": "2026-12-28T22:28:42.062Z"
       },
-      "5302580": {
-        "appid": "5302580",
-        "title": "This Goes Where?! Demo",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5302580/0dfe66a2eb7410c558d665c30388aed0f70a1caf/header.jpg?t=1798298576",
-        "link": "https://store.steampowered.com/app/5302580/",
+      "5626170": {
+        "appid": "5626170",
+        "title": "SCRAPHEAD",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626170/afb20cf4067cf291df835c031e487d06c474fba1/header.jpg?t=1796612981",
+        "link": "https://store.steampowered.com/app/5626170/",
         "comingSoon": true,
+        "date": null,
+        "dateLabel": "Coming soon",
+        "price": null,
+        "original": null,
+        "freeToPlay": false,
+        "checked": "2026-12-28T22:28:42.062Z"
+      },
+      "5733780": {
+        "appid": "5733780",
+        "title": "Lewd Manager : Great North",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/97b7ce7b35ef7251eb8187481fbac22b5e8a09a0/header.jpg?t=1798495525",
+        "link": "https://store.steampowered.com/app/5733780/",
+        "comingSoon": false,
         "date": "2026-12-28",
         "dateLabel": "28 Dec, 2026",
-        "price": 0,
-        "original": null,
-        "freeToPlay": true,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "price": 11.49,
+        "original": 11.49,
+        "freeToPlay": false,
+        "checked": "2026-12-28T22:28:42.062Z"
       },
-      "5419050": {
-        "appid": "5419050",
-        "title": "Black Brew Simulator: Prologue",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419050/211122ef82c4f053166976f37c039333b22d015d/header.jpg?t=1798390010",
-        "link": "https://store.steampowered.com/app/5419050/",
+      "5806570": {
+        "appid": "5806570",
+        "title": "Block & Blot: The Magical Misprint",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/c710c978f0fd87af54e43ec86fcb88105065d299/header.jpg?t=1798187553",
+        "link": "https://store.steampowered.com/app/5806570/",
         "comingSoon": true,
-        "date": "2026-12-28",
-        "dateLabel": "28 Dec, 2026",
-        "price": 0,
+        "date": null,
+        "dateLabel": "Coming soon",
+        "price": null,
         "original": null,
-        "freeToPlay": true,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "freeToPlay": false,
+        "checked": "2026-12-28T22:28:42.062Z"
       },
-      "5572880": {
-        "appid": "5572880",
-        "title": "Feed All to a Black Hole",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572880/46dc436120a604d5a0e14dbd860c0c3d937765b1/header.jpg?t=1798455313",
-        "link": "https://store.steampowered.com/app/5572880/",
+      "5814160": {
+        "appid": "5814160",
+        "title": "Drive Normal",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814160/d1ebeee5ab6c32041899ecbc0c251d19777690eb/header.jpg?t=1797971907",
+        "link": "https://store.steampowered.com/app/5814160/",
         "comingSoon": true,
         "date": "2026-12-28",
         "dateLabel": "28 Dec, 2026",
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "checked": "2026-12-28T22:28:42.062Z"
       },
-      "5715880": {
-        "appid": "5715880",
-        "title": "Loot Eater",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715880/d34d19b8760ea7fb33fdde0621263bf6546e443d/header.jpg?t=1798451835",
-        "link": "https://store.steampowered.com/app/5715880/",
+      "5819330": {
+        "appid": "5819330",
+        "title": "Afterlight: Wild Paper Autobattler",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819330/c64f9658fa656b31e2dc6e73da2a39f728a4af52/header.jpg?t=1798078668",
+        "link": "https://store.steampowered.com/app/5819330/",
         "comingSoon": true,
         "date": "2026-12-28",
         "dateLabel": "28 Dec, 2026",
         "price": null,
         "original": null,
         "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
-      },
-      "5787260": {
-        "appid": "5787260",
-        "title": "Do the Dishes - Tidy Up the Restaurant",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787260/8411beba10213498ac823bdc66af28c1f493887f/header.jpg?t=1798452564",
-        "link": "https://store.steampowered.com/app/5787260/",
-        "comingSoon": true,
-        "date": "2026-12-28",
-        "dateLabel": "28 Dec, 2026",
-        "price": null,
-        "original": null,
-        "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
-      },
-      "5792500": {
-        "appid": "5792500",
-        "title": "Escalation: Storm the Fort",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/4e180ae3c8f2620f30ebd467812a43e4b44124e1/header.jpg?t=1797856511",
-        "link": "https://store.steampowered.com/app/5792500/",
-        "comingSoon": true,
-        "date": "2026-12-28",
-        "dateLabel": "28 Dec, 2026",
-        "price": null,
-        "original": null,
-        "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
-      },
-      "5798150": {
-        "appid": "5798150",
-        "title": "Cash on the Loose",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798150/5c52bd41ba3d61233e199fe8411c7c1e154c56d3/header.jpg?t=1797858977",
-        "link": "https://store.steampowered.com/app/5798150/",
-        "comingSoon": true,
-        "date": "2026-12-28",
-        "dateLabel": "28 Dec, 2026",
-        "price": null,
-        "original": null,
-        "freeToPlay": false,
-        "checked": "2026-12-28T11:30:28.055Z"
+        "checked": "2026-12-28T22:28:42.062Z"
       }
     },
     "news": [
@@ -1670,10 +1670,22 @@
           "date": "2026-12-28",
           "price": 40.19
         }
+      ],
+      "Steam:5335510": [
+        {
+          "date": "2026-12-28",
+          "price": 7.19
+        }
+      ],
+      "Steam:3164500": [
+        {
+          "date": "2026-12-28",
+          "price": 11.7
+        }
       ]
     },
     "alerts": {},
-    "updated": "2026-12-28T11:30:28.055Z",
+    "updated": "2026-12-28T22:28:42.062Z",
     "config": {
       "country": "NL",
       "notifications": {
